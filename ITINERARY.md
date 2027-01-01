@@ -1,14 +1,13 @@
-# แพลนทริปปักกิ่ง 2027 V3 (16–18 ม.ค. 2570) — Unseen Winter, Red Brick, Matcha Panda & Ultra-Local
+# แพลนทริปปักกิ่ง 2027 V4 (16–18 ม.ค. 2570) — Unseen Winter, Red Brick, Matcha Panda, Qianmen Lights & Local Food
 
 > [!IMPORTANT]
-> **สรุปโครงทริป V3 (อัปเดตล่าสุด):**
+> **สรุปโครงทริป V4 (อัปเดตล่าสุด):**
 > - **ขาไป (TG674):** กรุงเทพฯ (BKK) ศุกร์ 15 ม.ค. 2027 `23:40` → ปักกิ่ง (PEK Terminal 3) **เสาร์ 16 ม.ค. 2027 `05:20`**
 > - **ขากลับ (TG615):** ปักกิ่ง (PEK Terminal 3) **จันทร์ 18 ม.ค. 2027 `17:05`** → กรุงเทพฯ (BKK) `21:20` *(ออกจากสถานี Beixinqiao ~13:15 น.)*
 > - **ที่พักที่จองแล้ว (16–18 ม.ค. 2027):** **Qiuguo Courtyard Hotel - Guomao Dawang Road Branch** (`秋果庭院酒店 · 北京国贸大望路地铁站店`) • ใกล้สถานี **Dawanglu (大望路站)** สาย 1 & สาย 14
-> - **สรุปอัปเดต V3 จาก V2:**
->   1. **Day 1 (เสาร์):** ดึง **Nintea Matcha (`九十葉抹茶与茶` — เมนู `抹竹熊猫` วาดหมีแพนด้าเล็กๆ บนฟองชา)** กลับมาในย่าน Sanlitun Taikoo Li ก่อนข้ามถนนกิน **Hu Teahouse หม้อไฟชาขาว 24 ชม.**
->   2. **Day 2 (อาทิตย์):** แทรก **Red Brick Art Museum (`红砖美术馆`)** รอบบ่าย **`15:35–16:30 น.`** (<1 ชม. ทันปิดรับเข้าชม `17:00 น.`, เปิดอังคาร–อาทิตย์ `10:00–17:30`, ปิดวันจันทร์!) ก่อนไปเช็กอินโชว์วังหลวง **Yan Wai Yan (`18:30`)** และย้าย **หม้อไฟถ่านทองแดง Nanmen (โฮ่วไห่ — เปิดถึง `23:00`)** เป็นมื้อดึกหลังจบโชว์ (`21:00–22:45 น.`)
->   3. **Day 3 (จันทร์):** ตัดกุ้งหม่าล่า `Hu Da` → แทนที่ด้วย **`北新桥卤煮老店` (Beixinqiao Luzhu Old Shop)** หลูจู่ฮั่วเซาโลคอลแท้ที่ไทยไม่มี ห่างทางออก B สถานี `Beixinqiao` แค่ **~150 เมตร!**
+> - **อัปเดตล่าสุด V4:**
+>   1. **Day 2 หลังโชว์ `Yan Wai Yan` (`21:00–22:00`):** แทนที่ `Nanmen Hotpot` → เดินถ่ายแสงสีโคมแดง & ซุ้มประตูจีน **`前门大街 & 正阳门` (Qianmen Street & Zhengyangmen)** *(ไฟเริ่มหรี่/ปิดราว `22:00 น.`)*
+>   2. **Day 3 มื้อเช้า (`09:40–10:20`):** เพิ่ม **`白魁老号` (Bai Kui Lao Hao, `交道口南大街158号`)** เปิดทุกวัน **`06:00–21:00`** (ห่าง `Beixinqiao` แค่ **`0.75 km`** & `Beiluoguxiang` **`0.78 km`**!) — `门钉肉饼`, `奶油炸糕`, `羊杂汤`, `豆汁儿`
 
 ---
 
@@ -60,7 +59,7 @@
 | **6** | 13:20 – 14:40 | **ลานน้ำแข็ง Shichahai + Sugar Cafe** | `什刹海冰场` / `糖房咖啡(前海东沿22号)` | เดินเหนือ ~15 นาที หรือ Didi 5 นาที | **Unseen หน้าหนาว!** ลานน้ำแข็งธรรมชาติ (~**¥100**, ~09:00–17:30 ตามสภาพอากาศ) + กระจกกลม Sugar Cafe | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Shichahai%20Beijing) |
 | **7** | 15:35 – 16:30 | **Red Brick Art Museum (พิพิธภัณฑ์อิฐแดง)** | `红砖美术馆 朝阳区崔各庄乡顺白路` | ออก Shichahai ~14:45 นั่ง **Didi ขึ้นเหนือ** (`14.90 km` เส้นตรง, ~35–45 นาที) • ใกล้สาย 15 `Maquanying` (`1.03 km`) | **เปิด 10:00–17:30 (ปิดรับเข้า 17:00)** • บัตรผู้ใหญ่ **¥120** *(ปรับตามนิทรรศการ)* • มุมสถาปัตยกรรมอิฐแดง+สวนจีนโมเดิร์น ใช้เวลา ~55 นาที | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Red%20Brick%20Art%20Museum%20Beijing) |
 | **8** | 18:30 – 20:30 | **ดินเนอร์โชว์วังหลวง Yan Wai Yan** | `宴外宴(西店记忆文创小镇D8号楼)` | ออก Red Brick ~16:35 นั่ง **Didi ตรงลงใต้-ตะวันออก** (`15.91 km` เส้นตรง, ~40–50 นาที) ทันเช็กอิน `18:00`! | **ต้องจองล่วงหน้า!** อยู่ห่างโรงแรมแค่ 2 สถานีสาย 1 (~6 นาที) | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Xidian%20Memory%20Creative%20Town%20Chaoyang%20Beijing) |
-| **N** | 21:00 – 22:45 *(Option มื้อดึก)* | **หม้อไฟถ่านทองแดง Nanmen Hotpot (โฮ่วไห่)** | `南门涮肉(后海店) 南官房胡同1号` | จบโชว์แล้วเรียก Didi ตรงไปโฮ่วไห่ *(หรือสลับเดินไฟกลางคืน `Qianmen`)* | เปิด **10:30/11:00–23:00** (โทร `010-83227033`) • หม้อถ่านทองแดงเนื้อแกะสดจิ้มซอสงา-เต้าหู้ยี้-ดอกกุยช่าย! | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=No.%201%20Nanguanfang%20Hutong%20Xicheng%20Beijing) |
+| **N** | 21:00 – 22:00 *(เดินไฟกลางคืน)* | **ไฟกลางคืน `前门大街 & 正阳门` (Qianmen & Zhengyangmen)** | `前门大街 正阳门` | จบโชว์ `20:30` เรียก Didi ตรง (~20–25 นาที) หรือ Didi กลับ `Sihui East` → สาย 1 → สาย 8 `Qianmen` | โคมแดง+ซุ้มประตูจีนเรืองแสง โล่งและสวยกว่ากลางวัน • **ไฟเริ่มหรี่/ปิดราว `22:00 น.` (ร้านปิด `21:00–22:00`)** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Qianmen%20Street%20Beijing) |
 
 ````carousel
 ![1. หอฟ้าเทียนถาน Temple of Heaven](./assets/photos/temple_of_heaven.jpg)
@@ -81,7 +80,7 @@
 <!-- slide -->
 ![8. โชว์วังหลวง Yan Wai Yan](./assets/photos/yan_wai_yan.jpg)
 <!-- slide -->
-![Option N. หม้อไฟถ่านทองแดง Nanmen Hotpot](./assets/photos/nanmen_hotpot.jpg)
+![9. ไฟกลางคืน Qianmen Street & Zhengyangmen](./assets/photos/qianmen_night.jpg)
 ````
 
 ---
@@ -92,19 +91,22 @@
 | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
 | **1** | 08:45 – 09:15 | **เช็กเอาต์ Qiuguo Courtyard Hotel (Dawanglu)** | `秋果庭院酒店(北京国贸大望路地铁站店)` | สาย 1→สาย 5 ลง **Beixinqiao** (~25 นาที) หรือ Didi (~20–25 นาที) | เช็กเอาต์พร้อมกระเป๋า วิ่งวันเวย์ไปโซนติด Airport Express | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=No.%2016%20Xidawang%20Road%20Chaoyang%20Beijing) |
 | **2** | 09:20 – 09:30 | **ฝากกระเป๋าสถานี Beixinqiao (จุด Airport Express)** | `北新桥地铁站 行李寄存` | ตู้ล็อกเกอร์สถานี หรือแอป `途简单` / `行李寄存` (~**¥10–¥20/ใบ**) | จุดขึ้น Airport Express และห่างร้านหลูจู่ฮั่วเซาแค่ **~150 ม.**! | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Beixinqiao%20Subway%20Station%20Beijing) |
-| **3** | 09:35 – 10:30 | **ฮูท่งลับแสงเช้า Beiluoguxiang + คาเฟ่อินดี้** | `北锣鼓巷` / `Coffee Tommy(北锣鼓巷27号)` | Didi 5 นาที (หรือสาย 5→สาย 2 `Andingmen`) | เงียบสงบไร้ทัวร์ แวะ `Coffee Tommy` (เปิด ~09:30) หรือ `方糖` (~10:00) | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Beiluoguxiang%20Dongcheng%20Beijing) |
-| **4** | 10:35 – 11:35 | **ฮูท่งอาร์ต-บูทีค Wudaoying Hutong** | `五道营胡同` | เดินตะวันออก ~8–10 นาทีจาก Beiluoguxiang | **เปิดวันจันทร์ปกติ!** ซอยคราฟต์-บูทีค-เรือนอิฐเถาไอวี่สุดชิค | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Wudaoying%20Hutong%20Dongcheng%20Beijing) |
-| **5** | 11:45 – 13:05 | **หลูจู่ฮั่วเซาตำนาน `北新桥卤煮老店` (Beixinqiao Luzhu)** | `北新桥卤煮老店(总店) 东四北大街141号` | เดินลงใต้ ~10–12 นาที — **อยู่ใต้ Exit B สถานี Beixinqiao ~150 ม.!** | เปิดทุกวัน **`07:30–04:00`** (เปิดวันจันทร์!) • ชามไส้/ปอดหมูตุ๋นพะโล้กระเทียมเข้มข้น + แผ่นแป้งหั่นเต๋าซดร้อนๆ หน้าหนาว! | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=141%20Dongsi%20North%20Street%20Dongcheng%20Beijing) |
-| **6** | 13:15 – 17:05 | **รับกระเป๋า Beixinqiao → Airport Express → PEK T3 (TG615)** | `北新桥站 首都机场线` → `北京首都国际机场3号航站楼` | เดิน ~2 นาทีรับกระเป๋าแล้วลง **Airport Express (`¥25`, ~25–30 นาที)** | ถึง PEK T3 ~**14:00–14:15 น.** เช็กอิน & Tax Refund เกือบ 3 ชม. • **TG615 ออก 17:05 น.** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Beijing%20Capital%20International%20Airport%20Terminal%203) |
+| **3** | 09:40 – 10:20 | **มื้อเช้าโลคอล `白魁老号` (Bai Kui Lao Hao)** | `白魁老号(交道口店) 交道口南大街158号` | เดินตะวันตกจาก `Beixinqiao` ~10 นาที (**`0.75 km`**) | เปิดทุกวัน **`06:00–21:00`** (เปิดวันจันทร์!) • **`门钉肉饼`** (แป้งจี่ไส้เนื้อซุปทะลัก), **`奶油炸糕`**, **`羊杂汤`**, **`豆汁儿`** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=158%20Jiaodaokou%20South%20Street%20Dongcheng%20Beijing) |
+| **4** | 10:25 – 11:10 | **ฮูท่งลับ Beiluoguxiang + คาเฟ่อินดี้** | `北锣鼓巷` / `Coffee Tommy(北锣鼓巷27号)` | เดินเหนือจาก `Bai Kui` ~10 นาที (**`0.78 km`**) | เงียบสงบไร้ทัวร์ แวะ `Coffee Tommy` (เปิด ~09:30) หรือ `方糖` (~10:00) | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Beiluoguxiang%20Dongcheng%20Beijing) |
+| **5** | 11:15 – 12:00 | **ฮูท่งอาร์ต-บูทีค Wudaoying Hutong** | `五道营胡同` | เดินตะวันออก ~8–10 นาทีจาก Beiluoguxiang | **เปิดวันจันทร์ปกติ!** ซอยคราฟต์-บูทีค-เรือนอิฐเถาไอวี่สุดชิค | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Wudaoying%20Hutong%20Dongcheng%20Beijing) |
+| **6** | 12:10 – 13:10 | **มื้อเที่ยงตำนาน `北新桥卤煮老店` (Beixinqiao Luzhu)** | `北新桥卤煮老店(总店) 东四北大街141号` | เดินลงใต้ ~10–12 นาที — **อยู่ใต้ Exit B สถานี Beixinqiao ~150 ม.!** | เปิดทุกวัน **`07:30–04:00`** (เปิดวันจันทร์!) • ชามไส้/ปอดหมูตุ๋นพะโล้กระเทียมเข้มข้น + แผ่นแป้งหั่นเต๋าซดร้อนๆ หน้าหนาว! | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=141%20Dongsi%20North%20Street%20Dongcheng%20Beijing) |
+| **7** | 13:15 – 17:05 | **รับกระเป๋า Beixinqiao → Airport Express → PEK T3 (TG615)** | `北新桥站 首都机场线` → `北京首都国际机场3号航站楼` | เดิน ~2 นาทีรับกระเป๋าแล้วลง **Airport Express (`¥25`, ~25–30 นาที)** | ถึง PEK T3 ~**14:00–14:15 น.** เช็กอิน & Tax Refund เกือบ 3 ชม. • **TG615 ออก 17:05 น.** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Beijing%20Capital%20International%20Airport%20Terminal%203) |
 
 ````carousel
-![3. ฮูท่งลับแสงเช้า Beiluoguxiang](./assets/photos/beiluoguxiang.jpg)
+![3. มื้อเช้าโลคอล Bai Kui Lao Hao — เหมินติงโร่วปิ่ง (门钉肉饼)](./assets/photos/mending_roubing.jpg)
 <!-- slide -->
-![4. ฮูท่งอาร์ต Wudaoying Hutong](./assets/photos/wudaoying.jpg)
+![4. ฮูท่งลับ Beiluoguxiang](./assets/photos/beiluoguxiang.jpg)
 <!-- slide -->
-![5. หลูจู่ฮั่วเซาโลคอลแท้ (Beixinqiao Luzhu Old Shop)](./assets/photos/luzhu_huoshao.jpg)
+![5. ฮูท่งอาร์ต Wudaoying Hutong](./assets/photos/wudaoying.jpg)
 <!-- slide -->
-![6. สนามบิน PEK Terminal 3](./assets/photos/pek_t3.jpg)
+![6. หลูจู่ฮั่วเซาโลคอลแท้ (Beixinqiao Luzhu Old Shop)](./assets/photos/luzhu_huoshao.jpg)
+<!-- slide -->
+![7. สนามบิน PEK Terminal 3](./assets/photos/pek_t3.jpg)
 ````
 
 ---
@@ -127,9 +129,9 @@ flowchart LR
 ```
 
 ### แผนที่เส้นทาง Day 2 (อาทิตย์ 17 ม.ค. 2027)
-- [เปิดเส้นทาง Day 2 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Dawanglu+Subway+Station+Beijing&destination=Xidian+Memory+Creative+Town+Chaoyang+Beijing&waypoints=Temple+of+Heaven+East+Gate+Beijing%7CDongxinglong+Street+Dongcheng+Beijing%7CXi+Xinglong+Street+Dongcheng+Beijing%7CNo.+7+Zhujia+Hutong+Xicheng+Beijing%7CJingshan+Park+Beijing%7CShichahai+Beijing%7CRed+Brick+Art+Museum+Beijing&travelmode=driving)
+- [เปิดเส้นทาง Day 2 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Dawanglu+Subway+Station+Beijing&destination=Qianmen+Street+Beijing&waypoints=Temple+of+Heaven+East+Gate+Beijing%7CDongxinglong+Street+Dongcheng+Beijing%7CXi+Xinglong+Street+Dongcheng+Beijing%7CNo.+7+Zhujia+Hutong+Xicheng+Beijing%7CJingshan+Park+Beijing%7CShichahai+Beijing%7CRed+Brick+Art+Museum+Beijing%7CXidian+Memory+Creative+Town+Chaoyang+Beijing&travelmode=driving)
 
-![แผนที่เส้นทาง Day 2 ปักกิ่ง V3](./assets/maps/day2_route_map.png)
+![แผนที่เส้นทาง Day 2 ปักกิ่ง V4](./assets/maps/day2_route_map.png)
 
 ```mermaid
 flowchart LR
@@ -141,26 +143,27 @@ flowchart LR
     D5 -->|"เดิน/Didi 5 นาที"| D6["6. ลานน้ำแข็ง Shichahai + Sugar Cafe"]
     D6 -->|"Didi เหนือ ~35-45 นาที"| D7["7. Red Brick Art Museum (15:35-16:30)"]
     D7 -->|"Didi ใต้-ตะวันออก ~40-50 นาที"| D8["8. Yan Wai Yan (18:30)"]
-    D8 -.->|"Didi ค่ำ (ปิด 23:00)"| DN["Option N: Nanmen Hotpot โฮ่วไห่"]
+    D8 -.->|"Didi / สาย 1+8"| D9["9. ไฟกลางคืน Qianmen & Zhengyangmen (21:00-22:00)"]
 ```
 
 ### แผนที่เส้นทาง Day 3 (จันทร์ 18 ม.ค. 2027)
-- [เปิดเส้นทาง Day 3 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Dawanglu+Subway+Station+Beijing&destination=Beijing+Capital+International+Airport+Terminal+3&waypoints=Beixinqiao+Station+Beijing%7CBeiluoguxiang+Dongcheng+Beijing%7CWudaoying+Hutong+Dongcheng+Beijing%7C141+Dongsi+North+Street+Dongcheng+Beijing&travelmode=transit)
+- [เปิดเส้นทาง Day 3 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Dawanglu+Subway+Station+Beijing&destination=Beijing+Capital+International+Airport+Terminal+3&waypoints=Beixinqiao+Station+Beijing%7C158+Jiaodaokou+South+Street+Dongcheng+Beijing%7CBeiluoguxiang+Dongcheng+Beijing%7CWudaoying+Hutong+Dongcheng+Beijing%7C141+Dongsi+North+Street+Dongcheng+Beijing&travelmode=transit)
 
-![แผนที่เส้นทาง Day 3 ปักกิ่ง V3](./assets/maps/day3_route_map.png)
+![แผนที่เส้นทาง Day 3 ปักกิ่ง V4](./assets/maps/day3_route_map.png)
 
 ```mermaid
 flowchart LR
     M1["1. เช็กเอาต์ Qiuguo Hotel (08:45)"] -->|"สาย 1 > สาย 5 / Didi"| M2["2. ฝากกระเป๋า Beixinqiao (09:20)"]
-    M2 -->|"Didi 5 นาที"| M3["3. Beiluoguxiang + Coffee Tommy"]
-    M3 -->|"เดิน ~10 นาที"| M4["4. Wudaoying Hutong (10:35)"]
-    M4 -->|"เดิน ~10-12 นาที"| M5["5. หลูจู่ฮั่วเซา Beixinqiao Luzhu (11:45)"]
-    M5 -->|"เดิน 2 นาที รับกระเป๋า > Airport Express ¥25"| M6["6. สนามบิน PEK T3 (TG615 17:05)"]
+    M2 -->|"เดิน 0.75 km"| M3["3. เช้า Bai Kui Lao Hao (09:40)"]
+    M3 -->|"เดิน 0.78 km"| M4["4. Beiluoguxiang + Coffee Tommy"]
+    M4 -->|"เดิน ~10 นาที"| M5["5. Wudaoying Hutong (11:15)"]
+    M5 -->|"เดิน ~10-12 นาที"| M6["6. เที่ยง Beixinqiao Luzhu (12:10)"]
+    M6 -->|"เดิน 2 นาที รับกระเป๋า > Airport Express ¥25"| M7["7. สนามบิน PEK T3 (TG615 17:05)"]
 ```
 
 ---
 
-## ส่วนที่ 3 : สรุปค่าใช้จ่ายคงที่ที่ยืนยันได้ (ต่อคน — V3)
+## ส่วนที่ 3 : สรุปค่าใช้จ่ายคงที่ที่ยืนยันได้ (ต่อคน — V4)
 *(คำนวณด้วยสคริปต์ Python — ไม่รวมตั๋วเครื่องบิน, โรงแรม, บัตร Universal Express, อาหาร, โชว์ Yan Wai Yan, ตู้ฝากกระเป๋า ~¥10–¥20 และ Didi)*
 
 | รายการ | ราคาต่อคน (CNY) | หมายเหตุ |
@@ -177,5 +180,5 @@ flowchart LR
 
 ### หมายเหตุอื่นๆ
 - **พระราชวังฤดูร้อน (Summer Palace):** ยังพักไว้เป็น Standby ตามเดิม
-- **จุดที่ตัดออกใน V2–V3:** `Pop Mart City Park`, `Tao Tao Ju`, `Bathhouse Cafe`, `Fei Da Chu`, `Li Qun Roast Duck`, `Hu Da Mala Crayfish`
+- **จุดที่ตัดออกใน V2–V4:** `Pop Mart City Park`, `Tao Tao Ju`, `Bathhouse Cafe`, `Fei Da Chu`, `Li Qun Roast Duck`, `Hu Da Mala Crayfish`, `Nanmen Hotpot`
 - **ที่พักที่จองแล้ว (16–18 ม.ค.):** `Qiuguo Courtyard Hotel - Guomao Dawang Road Branch` (`北京市朝阳区西大望路下甸厂坡村16号广通惠河产业园103号`)
