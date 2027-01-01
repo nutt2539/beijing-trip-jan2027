@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Beijing 2027 — Mobile &amp; Interactive Subway Route Explorer</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="stylesheet" href="./assets/vendor/leaflet.css" onerror="this.onerror=null;this.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';" />
+  <script src="./assets/vendor/leaflet.js"></script>
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Sukhumvit Set", "Thonburi", "Noto Sans Thai", "Segoe UI", sans-serif;
+      background-color: var(--background, #f1f5f9);
+      color: var(--foreground, #0f172a);
+    }
+    .surf-card {
+      background-color: var(--card, #ffffff);
+      border-color: var(--border, #e2e8f0);
+      color: var(--foreground, #0f172a);
+    }
+    .surf-content {
+      background-color: var(--content, #f8fafc);
+      border-color: var(--border, #cbd5e1);
+      color: var(--foreground, #0f172a);
+    }
+    .surf-secondary {
+      background-color: var(--secondary, #e2e8f0);
+      color: var(--secondary-foreground, #1e293b);
+    }
+    .sticky-bar {
+      background-color: var(--background, rgba(241, 245, 249, 0.94));
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .btn-primary {
+      background-color: var(--primary, #2563eb);
+      color: var(--primary-foreground, #ffffff);
+    }
+    .btn-outline {
+      background-color: var(--card, #ffffff);
+      border-color: var(--border, #cbd5e1);
+      color: var(--foreground, #0f172a);
+    }
+    .btn-outline:hover { border-color: var(--primary, #2563eb); }
+    .txt-fg { color: var(--foreground, #0f172a); }
+    .txt-muted { color: var(--muted-foreground, #475569); }
+    .txt-primary { color: var(--primary, #2563eb); }
+    .txt-success { color: var(--success, #16a34a); }
+    .txt-code { color: var(--code-foreground, #be123c); }
+    .bdr-main { border-color: var(--border, #cbd5e1); }
+
+    .tab-btn {
+      background-color: var(--card, #ffffff);
+      color: var(--foreground, #0f172a);
+      border-color: var(--border, #cbd5e1);
+    }
+    .tab-btn:hover { border-color: var(--primary, #2563eb); }
+    .tab-btn[data-active="true"] {
+      background-color: var(--primary, #2563eb);
+      color: var(--primary-foreground, #ffffff);
+      border-color: var(--primary, #2563eb);
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.24);
+    }
+    .stop-card {
+      background-color: var(--content, #f8fafc);
+      border-color: var(--border, #e2e8f0);
+      color: var(--foreground, #0f172a);
+    }
+    .stop-card:hover { border-color: var(--primary, #2563eb); }
+    .stop-card[data-selected="true"] {
+      background-color: var(--card, #ffffff);
+      border-color: var(--primary, #2563eb);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.22);
+    }
+    .mode-pill { color: var(--muted-foreground, #475569); }
+    .mode-pill[data-active="true"] {
+      background-color: var(--primary, #2563eb);
+      color: var(--primary-foreground, #ffffff);
+    }
+    .alert-hanfu {
+      background-color: var(--content, #fffbeb);
+      border-color: var(--warning, #d97706);
+      color: var(--foreground, #0f172a);
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Responsive map height tuned for mobile phones vs desktop */
+    .map-box-height { height: 285px; }
+    @media (min-width: 640px) { .map-box-height { height: 390px; } }
+    @media (min-width: 1024px) { .map-box-height { height: 430px; } }
+
+    /* Prevent Tailwind preflight from breaking Leaflet tiles */
+    .leaflet-container img.leaflet-tile,
+    .leaflet-container img.leaflet-marker-icon,
+    .leaflet-container img.leaflet-marker-shadow {
+      max-width: none !important;
+      max-height: none !important;
+    }
+    .leaflet-container {
+      font-family: inherit;
+      z-index: 1;
+    }
+    .leaflet-popup-content-wrapper {
+      border-radius: 12px;
+      padding: 2px;
+    }
+    .leaflet-popup-content {
+      margin: 10px 12px;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .pin-marker {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      color: #ffffff;
+      font-weight: 700;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.35);
+      transition: transform 0.15s ease;
+    }
+    .pin-marker.selected {
+      transform: scale(1.22);
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.30), 0 4px 14px rgba(15, 23, 42, 0.45);
+    }
+    .safe-bottom { padding-bottom: calc(1.5rem + env(safe-area-inset-bottom)); }
+  </style>
+</head>
+<body class="antialiased">
+  <div class="max-w-6xl mx-auto px-3 sm:px-4 pt-3 sm:pt-5 safe-bottom space-y-3 sm:space-y-4">
+
+    <!-- Compact Mobile-Friendly Header -->
+    <header class="surf-card border rounded-2xl p-3.5 sm:p-5 shadow-sm flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <div class="space-y-1">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="btn-primary px-2.5 py-0.5 rounded-full text-xs font-semibold">16–18 ม.ค. 2027</span>
+          <span class="surf-secondary px-2.5 py-0.5 rounded-full text-xs font-medium">TG674 (05:20) • TG615 (17:05)</span>
+          <span class="surf-secondary hidden sm:inline-block px-2.5 py-0.5 rounded-full text-xs font-medium">ฐานที่พัก: Wangfujing / Qianmen</span>
+        </div>
+        <h1 class="text-lg sm:text-2xl font-bold tracking-tight leading-snug">Beijing 2027 — Subway Route Explorer</h1>
+        <p class="text-xs sm:text-sm txt-muted">ซูม-ลากแผนที่จริง กดจุดแวะเพื่อดูรูป ก๊อปปี้ชื่อจีนลง Amap/Didi และเปิด Google Maps</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <a id="dayRouteLink" target="_blank" rel="noopener" class="btn-primary w-full md:w-auto min-h-[42px] inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold hover:opacity-90 shadow-sm transition no-underline">
+          เปิดเส้นทางรวม Google Maps ↗
+        </a>
+      </div>
+    </header>
+
+    <!-- Sticky 4-Tab Navigation Bar (fits 1 row cleanly even on 360px phone) -->
+    <nav class="sticky top-0 z-[600] sticky-bar py-1.5 -mx-3 px-3 sm:mx-0 sm:px-0 sm:py-0 sm:static">
+      <div class="grid grid-cols-4 sm:flex sm:flex-wrap gap-1.5 sm:gap-2">
+        <button type="button" onclick="selectTab('day1')" id="tab-day1" data-active="true" class="tab-btn min-h-[44px] px-2 sm:px-4 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer transition flex flex-col sm:flex-row items-center justify-center sm:gap-1 leading-tight text-center">
+          <span>Day 1</span>
+          <span class="text-[11px] opacity-85 sm:hidden">16 ม.ค.</span>
+          <span class="hidden sm:inline">• เสาร์ 16 ม.ค. (Universal + Sanlitun)</span>
+        </button>
+        <button type="button" onclick="selectTab('day2')" id="tab-day2" data-active="false" class="tab-btn min-h-[44px] px-2 sm:px-4 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer transition flex flex-col sm:flex-row items-center justify-center sm:gap-1 leading-tight text-center">
+          <span>Day 2</span>
+          <span class="text-[11px] opacity-85 sm:hidden">17 ม.ค.</span>
+          <span class="hidden sm:inline">• อาทิตย์ 17 ม.ค. (แกนกลาง + Yan Wai Yan)</span>
+        </button>
+        <button type="button" onclick="selectTab('day3')" id="tab-day3" data-active="false" class="tab-btn min-h-[44px] px-2 sm:px-4 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer transition flex flex-col sm:flex-row items-center justify-center sm:gap-1 leading-tight text-center">
+          <span>Day 3</span>
+          <span class="text-[11px] opacity-85 sm:hidden">18 ม.ค.</span>
+          <span class="hidden sm:inline">• จันทร์ 18 ม.ค. (Pop Mart → PEK)</span>
+        </button>
+        <button type="button" onclick="selectTab('prep')" id="tab-prep" data-active="false" class="tab-btn min-h-[44px] px-2 sm:px-4 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer transition flex flex-col sm:flex-row items-center justify-center sm:gap-1 leading-tight text-center">
+          <span>เตรียมตัว</span>
+          <span class="text-[11px] opacity-85 sm:hidden">เช็กลิสต์</span>
+          <span class="hidden sm:inline">• เช็กลิสต์การจอง &amp; หน้าหนาว</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Route View (Days 1-3) -->
+    <div id="routeView" class="grid grid-cols-1 lg:grid-cols-12 gap-3.5 sm:gap-4 items-start">
+      <!-- Left: Live Interactive Map & Active Stop Card -->
+      <section class="lg:col-span-7 surf-card border rounded-2xl p-3 sm:p-4 shadow-sm space-y-3 min-w-0">
+        <div class="flex items-start justify-between gap-2">
+          <div class="min-w-0 flex-1">
+            <h2 id="mapTitle" class="text-sm sm:text-base font-bold leading-snug"></h2>
+            <p id="mapSubtitle" class="text-xs txt-muted mt-0.5 line-clamp-2"></p>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" id="lockMapBtn" onclick="toggleMapLock()" class="btn-outline min-h-[36px] px-2.5 py-1 rounded-lg text-xs font-semibold border cursor-pointer transition sm:hidden" title="ล็อก/ปลดล็อกการเลื่อนแผนที่">
+              🖐️ เลื่อนได้
+            </button>
+            <button type="button" onclick="fitCurrentDayBounds()" class="btn-outline min-h-[36px] px-2.5 py-1 rounded-lg text-xs font-semibold border cursor-pointer transition">
+              ภาพรวม ⟲
+            </button>
+          </div>
+        </div>
+
+        <!-- Layer Switcher Bar (2x2 on mobile, single row on desktop) -->
+        <div class="surf-content grid grid-cols-2 sm:inline-flex rounded-xl border p-1 text-xs gap-1 w-full sm:w-auto">
+          <button type="button" id="layer-transit" data-active="true" onclick="switchBaseLayer('transit')" class="mode-pill min-h-[36px] px-2.5 py-1 rounded-lg font-semibold cursor-pointer transition text-center">
+            🚇 รถไฟฟ้า &amp; ถนน
+          </button>
+          <button type="button" id="layer-osm" data-active="false" onclick="switchBaseLayer('osm')" class="mode-pill min-h-[36px] px-2.5 py-1 rounded-lg font-semibold cursor-pointer transition text-center">
+            🗺️ ถนน/ซอยละเอียด
+          </button>
+          <button type="button" id="layer-sat" data-active="false" onclick="switchBaseLayer('sat')" class="mode-pill min-h-[36px] px-2.5 py-1 rounded-lg font-semibold cursor-pointer transition text-center">
+            🛰️ ภาพดาวเทียม
+          </button>
+          <button type="button" id="layer-static" data-active="false" onclick="switchBaseLayer('static')" class="mode-pill min-h-[36px] px-2.5 py-1 rounded-lg font-semibold cursor-pointer transition text-center">
+            🖼️ แผนที่สรุป PNG
+          </button>
+        </div>
+
+        <!-- Day 2 Hanfu Mode Toggle -->
+        <div id="hanfuToggleWrap" class="surf-secondary hidden flex-wrap items-center justify-between gap-2 px-3 py-2.5 rounded-xl">
+          <label class="text-xs font-semibold flex items-center gap-2.5 cursor-pointer">
+            <input type="checkbox" id="hanfuMode" onchange="renderDay()" class="w-4 h-4 accent-blue-600 shrink-0" />
+            <span>โหมดแต่งชุดฮั่นฝู Yan Wai Yan (ถึง 16:30 น.)</span>
+          </label>
+          <span class="text-xs txt-muted">ปรับเวลาช่วงบ่ายอัตโนมัติ</span>
+        </div>
+
+        <!-- Live Leaflet Map Container -->
+        <div id="liveMapWrap" class="surf-content relative w-full rounded-xl overflow-hidden border">
+          <div id="leafletMap" class="w-full map-box-height"></div>
+          <div id="offlineNotice" class="hidden absolute bottom-2 left-2 right-2 sm:right-auto z-[500] px-2.5 py-1.5 rounded-lg text-xs font-medium bg-amber-50 border border-amber-300 text-amber-900 shadow">
+            โหลดแผนที่ออนไลน์ไม่สำเร็จ — กด <strong>🖼️ แผนที่สรุป PNG</strong> เพื่อดูแผนที่ออฟไลน์ได้ทันที
+          </div>
+        </div>
+
+        <!-- Static Summary Route Map (PNG) -->
+        <div id="staticMapBox" class="surf-card hidden w-full rounded-xl overflow-hidden border">
+          <img id="staticMapImg" alt="Route Map" class="w-full h-auto block cursor-zoom-in" onclick="openLightbox(this.src, document.getElementById('mapTitle').textContent)" />
+        </div>
+
+        <!-- Selected Stop Spotlight with Prev/Next Stepper & Big Mobile Touch Buttons -->
+        <div id="spotlight" class="surf-content rounded-xl border p-3 sm:p-3.5 space-y-3">
+          <!-- One-hand Prev / Counter / Next Stepper -->
+          <div class="bdr-main flex items-center justify-between gap-2 pb-2.5 border-b">
+            <button type="button" onclick="stepStop(-1)" class="btn-outline min-h-[38px] px-3 py-1 rounded-lg text-xs font-semibold border cursor-pointer transition">
+              ◀ ก่อนหน้า
+            </button>
+            <div class="text-xs font-semibold txt-muted text-center">
+              จุดแวะ <span id="stepCounter" class="txt-fg font-mono">1 / 7</span>
+            </div>
+            <button type="button" onclick="stepStop(1)" class="btn-outline min-h-[38px] px-3 py-1 rounded-lg text-xs font-semibold border cursor-pointer transition">
+              ถัดไป ▶
+            </button>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <div class="w-full sm:w-44 shrink-0 space-y-2">
+              <img id="spotMainImg" alt="Place photo" class="surf-card bdr-main w-full h-44 sm:h-32 object-cover rounded-xl border cursor-zoom-in" onclick="openLightbox(this.src, document.getElementById('spotName').textContent)" />
+              <div id="spotExtraThumbs" class="flex gap-2 overflow-x-auto pb-0.5"></div>
+            </div>
+
+            <div class="flex-1 min-w-0 space-y-2.5">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span id="spotBadge" class="btn-primary inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0">1</span>
+                  <span id="spotTime" class="text-xs font-mono font-semibold txt-muted"></span>
+                </div>
+                <h3 id="spotName" class="text-base font-bold mt-1 leading-snug"></h3>
+              </div>
+
+              <div class="text-xs sm:text-[13px] space-y-1.5 leading-relaxed">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="font-semibold txt-muted">ชื่อจีน:</span>
+                  <code id="spotCn" class="surf-card bdr-main txt-code px-2 py-1 rounded-md border font-semibold select-all"></code>
+                </div>
+                <div><span class="font-semibold txt-muted">การเดินทาง:</span> <span id="spotTransit"></span></div>
+                <div><span class="font-semibold txt-muted">โน้ต / เวลาเปิด:</span> <span id="spotNote"></span></div>
+              </div>
+
+              <!-- Big Mobile-Friendly Action Buttons -->
+              <div class="grid grid-cols-2 sm:flex sm:flex-wrap gap-2 pt-1">
+                <button id="copyCnBtn" type="button" onclick="copyCurrentCn()" class="btn-outline min-h-[42px] px-3 py-2 rounded-xl text-xs font-semibold border cursor-pointer transition flex items-center justify-center text-center">
+                  📋 ก๊อปปี้ชื่อจีน
+                </button>
+                <a id="spotMapBtn" target="_blank" rel="noopener" class="btn-primary min-h-[42px] px-3 py-2 rounded-xl text-xs font-semibold hover:opacity-90 transition no-underline flex items-center justify-center text-center">
+                  🗺️ Google Maps ↗
+                </a>
+                <button type="button" onclick="zoomToCurrentStop()" class="btn-outline col-span-2 sm:col-span-1 min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer transition flex items-center justify-center">
+                  🔍 ซูมลงจุดนี้บนแผนที่
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Numbered Stop List with Thumbnails -->
+      <section class="lg:col-span-5 surf-card border rounded-2xl p-3 sm:p-4 shadow-sm space-y-3 min-w-0">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm sm:text-base font-bold">ลำดับจุดแวะ (จุดแรก → จุดสุดท้าย)</h2>
+          <span id="stopCountBadge" class="surf-secondary text-xs font-semibold px-2.5 py-0.5 rounded-full"></span>
+        </div>
+        <div id="hanfuAlert" class="alert-hanfu hidden rounded-xl border p-3 text-xs leading-relaxed">
+          <strong>โหมดแต่งชุดฮั่นฝู Yan Wai Yan (ถึง 16:30):</strong> ระบบปรับให้ออกจากโซน Shichahai / Voyage Coffee ตอน <strong>15:40 น.</strong> ยิงตรงไปสถานี Sihui East และย้าย <strong>Bathhouse Cafe</strong> ไปแวะหลังจบโชว์ (21:00) หรือเช้าวันจันทร์แทนครับ
+        </div>
+        <div id="stopList" class="space-y-2"></div>
+      </section>
+    </div>
+
+    <!-- Prep & Checklist View -->
+    <div id="prepView" class="hidden grid-cols-1 md:grid-cols-2 gap-4">
+      <section class="surf-card border rounded-2xl p-4 sm:p-5 shadow-sm space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-base font-bold">เช็กลิสต์การจอง &amp; เตรียมตัวก่อนบิน</h2>
+          <span id="checkProgress" class="txt-primary text-xs font-mono font-semibold">0/9</span>
+        </div>
+        <div id="checklistItems" class="space-y-2"></div>
+      </section>
+
+      <section class="space-y-4">
+        <div class="surf-card border rounded-2xl p-4 sm:p-5 shadow-sm space-y-2.5">
+          <h2 class="text-base font-bold">สรุปค่าใช้จ่ายคงที่ที่ยืนยันราคาได้ (ต่อคน)</h2>
+          <div class="text-xs sm:text-[13px] space-y-1.5">
+            <div class="bdr-main flex justify-between gap-2 py-1.5 border-b"><span>Capital Airport Express (ไป-กลับ PEK)</span><span class="font-mono font-semibold shrink-0">¥50 (¥25 × 2)</span></div>
+            <div class="bdr-main flex justify-between gap-2 py-1.5 border-b"><span>รถไฟฟ้าใต้ดินปักกิ่ง (~9 เที่ยว)</span><span class="font-mono font-semibold shrink-0">¥36 – ¥54</span></div>
+            <div class="bdr-main flex justify-between gap-2 py-1.5 border-b"><span>หอฟ้าเทียนถาน (Combined Ticket หน้าหนาว)</span><span class="font-mono font-semibold shrink-0">¥28</span></div>
+            <div class="bdr-main flex justify-between gap-2 py-1.5 border-b"><span>สวน Jingshan Park (ชมวิววังต้องห้าม)</span><span class="font-mono font-semibold shrink-0">¥2</span></div>
+            <div class="bdr-main flex justify-between gap-2 py-1.5 border-b"><span>China World Mall Rooftop (วิว CBD)</span><span class="txt-success font-mono font-semibold shrink-0">ฟรี (¥0)</span></div>
+            <div class="bdr-main flex justify-between gap-2 py-1.5 border-b"><span>Pop Mart City Park (ชม / รวมเครื่องเล่น)</span><span class="font-mono font-semibold shrink-0">¥98–¥128 / ¥178–¥238</span></div>
+            <div class="flex justify-between gap-2 pt-2 text-sm font-bold"><span>รวมค่าเดินทางหลัก + ค่าเข้าชม</span><span class="txt-primary font-mono shrink-0">¥214 – ¥372</span></div>
+          </div>
+          <p class="txt-muted text-xs">*ไม่รวมตั๋วเครื่องบิน, โรงแรม, บัตร Universal Express ที่ซื้อแล้ว, อาหาร, โชว์ Yan Wai Yan และ Didi</p>
+        </div>
+
+        <div class="surf-card border rounded-2xl p-4 sm:p-5 shadow-sm space-y-2 text-xs sm:text-[13px] leading-relaxed">
+          <h2 class="text-base font-bold">ทิปเอาตัวรอดหน้าหนาว ม.ค. (-7°C ถึง 2°C)</h2>
+          <ul class="txt-muted list-disc pl-4 space-y-2">
+            <li><strong class="txt-fg">Alipay Transport QR:</strong> เปิดใช้ Beijing Subway QR ใน Alipay ติ๊ดขึ้นรถไฟฟ้า &amp; Airport Express ได้เลยไม่ต้องต่อคิวซื้อตั๋ว</li>
+            <li><strong class="txt-fg">Amap (高德地图) / Apple Maps:</strong> แม่นยำกว่า Google Maps ในจีนแผ่นดินใหญ่ (กดปุ่มก๊อปปี้ชื่อจีนจากการ์ดแต่ละจุดไปวางได้เลย)</li>
+            <li><strong class="txt-fg">Power Bank กฎการบินจีน:</strong> อากาศติดลบแบตหมดไวมาก พกพาวเวอร์แบงก์ขึ้นเครื่องเท่านั้น และต้องมีฉลากความจุ Wh/mAh (ไม่เกิน 100Wh) ชัดเจน</li>
+            <li><strong class="txt-fg">รถไฟฟ้าปิด ~23:00–23:30 น.:</strong> คืนไหนไป Hu Teahouse 24h หรือ InChimney ดึกกว่านั้น ให้กดเรียก Didi ใน Alipay กลับโรงแรม (~15–20 นาที)</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 z-[900] hidden items-center justify-center bg-black/85 p-3 sm:p-5" onclick="closeLightbox()">
+      <div class="max-w-4xl w-full space-y-3 text-center" onclick="event.stopPropagation()">
+        <img id="lightboxImg" alt="Zoomed view" class="max-h-[78vh] mx-auto rounded-xl shadow-2xl object-contain bg-white" />
+        <div class="flex items-center justify-between gap-2 text-white text-xs sm:text-sm px-1">
+          <span id="lightboxCap" class="font-medium text-left"></span>
+          <button type="button" onclick="closeLightbox()" class="min-h-[38px] px-4 py-1.5 rounded-lg bg-white/20 hover:bg-white/30 cursor-pointer shrink-0">ปิด</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copy Toast -->
+    <div id="toast" class="btn-primary fixed bottom-5 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:right-5 z-[950] hidden px-4 py-2.5 rounded-xl text-xs font-semibold shadow-lg whitespace-nowrap max-w-[90vw] truncate">
+      คัดลอกชื่อจีนเรียบร้อยแล้ว!
+    </div>
+  </div>
+
+<script>
+const STATIC_MAPS = {
+  day1: "./assets/maps/day1_route_map.png",
+  day2: "./assets/maps/day2_route_map.png",
+  day3: "./assets/maps/day3_route_map.png"
+};
+
+const DAYS = {
+  day1: {
+    title: "Day 1 (เสาร์ 16 ม.ค. 2027) — Universal + CBD + Sanlitun",
+    subtitle: "Airport Express (06:22) → ฝากกระเป๋า Wangfujing → สาย 1 ยิงตรงไป-กลับ Universal → สาย 10 ช้อป-กิน Sanlitun",
+    colorToken: "--chart-1",
+    fallbackColor: "#2563eb",
+    routeUrl: "https://www.google.com/maps/dir/?api=1&origin=Beijing+Capital+International+Airport+Terminal+3&destination=Taikoo+Li+Sanlitun+Beijing&waypoints=Wangfujing+Subway+Station+Beijing%7CUniversal+Studios+Beijing%7CChina+World+Mall+Beijing+Guomao&travelmode=transit",
+    stops: [
+      { num: "1", time: "05:20 – 06:22", name: "สนามบินปักกิ่ง PEK Terminal 3", cn: "北京首都国际机场3号航站楼", lat: 40.051731, lon: 116.609442, transit: "TG674 ลงเครื่อง 05:20 → Capital Airport Express ขบวนแรกออก 06:22 น. (¥25)", note: "สถานีอยู่ชั้น 2 อาคารจอดรถ T3 (~25–30 นาทีถึง Dongzhimen/Beixinqiao)", mapUrl: "https://www.google.com/maps/search/?api=1&query=Beijing%20Capital%20International%20Airport%20Terminal%203", photos: ["./assets/photos/pek_t3.jpg"] },
+      { num: "2", time: "07:30 – 09:00", name: "โซนโรงแรม Wangfujing (ฝากกระเป๋า)", cn: "王府井地铁站", lat: 39.906950, lon: 116.405279, transit: "Beixinqiao (สาย 5) → Dongdan → สาย 1 ลง Wangfujing", note: "ฝากกระเป๋าที่ล็อบบี้ เปลี่ยนชุดกันหนาวเต็มสตรีม + หาอาหารเช้า", mapUrl: "https://www.google.com/maps/search/?api=1&query=Wangfujing%20Subway%20Station%20Beijing", photos: ["./assets/photos/wangfujing.jpg"] },
+      { num: "3", time: "10:00 – 18:00", name: "Universal Studios Beijing", cn: "北京环球度假区", lat: 39.854838, lon: 116.677786, transit: "สาย 1 (Batong) ยิงตรงจาก Wangfujing ไม่ต้องเปลี่ยนสาย (~50–55 นาที)", note: "เปิดช่วง ม.ค. ~09:00/10:00–19:00/20:00 • มี Express แล้วเดินชิล สลับเข้าโซน Indoor คลายหนาว", mapUrl: "https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Beijing", photos: ["./assets/photos/universal.jpg"] },
+      { num: "4", time: "18:45 – 19:30", name: "China World Mall ชั้น 6 (วิว CBD ฟรี)", cn: "国贸商城北区6层露台", lat: 39.910448, lon: 116.455008, transit: "สาย 1 ขากลับลงสถานี Guomao (国贸站) ~40 นาที", note: "เปิด 10:00–22:00 • เข้าฟรี! ขึ้นลิฟต์โซน North District ชั้น 6 ชมวิวตึก CCTV ยามค่ำ", mapUrl: "https://www.google.com/maps/search/?api=1&query=China%20World%20Mall%20Beijing%20Guomao", photos: ["./assets/photos/cbd_night.jpg", "./assets/photos/china_world_cbd.jpg"] },
+      { num: "5", time: "19:45 – 22:15", name: "Sanlitun Taikoo Li (Fei Da Chu + Nintea)", cn: "三里屯太古里西区 费大厨", lat: 39.933377, lon: 116.446788, transit: "สาย 10 จาก Guomao ขึ้นเหนือ 2 สถานี ลง Tuanjiehu (团结湖站) Exit A", note: "Fei Da Chu (ชั้น 4 Taikoo Li West) / Xiao DaDong + มัทฉะแพนด้า Nintea Matcha (ปิด 22:00)", mapUrl: "https://www.google.com/maps/search/?api=1&query=Taikoo%20Li%20Sanlitun%20Beijing", photos: ["./assets/photos/sanlitun_night.jpg", "./assets/photos/fei_da_chu.jpg", "./assets/photos/nintea_matcha.jpg", "./assets/photos/xiao_dadong.jpg"] },
+      { num: "A", opt: true, fromIdx: 4, time: "22:15+ (Option ดึก)", name: "Hu Teahouse Hotpot (หม้อไฟชาขาว 24 ชม.)", cn: "壶茶馆火锅(三里屯SOHO店)", lat: 39.930920, lon: 116.447435, transit: "เดินข้ามถนนจาก Taikoo Li ~5 นาที (Sanlitun SOHO ตึก 1 ชั้น 3 ห้อง 1308)", note: "เปิด 24 ชั่วโมง! ซุปเห็ดชาขาวหอมๆ คู่ซุปหม่าล่า เหมาะซดร้อนๆ ดึกๆ", mapUrl: "https://www.google.com/maps/search/?api=1&query=Sanlitun%20SOHO%20Building%201%20Beijing", photos: ["./assets/photos/hu_teahouse.jpg"] },
+      { num: "B", opt: true, fromIdx: 4, time: "22:30+ (Option ดึก)", name: "InChimney Bar (บาร์ปล่องไฟ)", cn: "北京记忆烟囱里(越界锦荟园)", lat: 39.975959, lon: 116.411355, transit: "สาย 10 ลง Huixinxijie Nankou (ก่อน 22:45) หรือ Didi 15 นาที • ขากลับหลัง 23:00 ใช้ Didi", note: "เปิด 17:00–02:00 • ค็อกเทลบาร์ในปล่องไฟโรงงานเก่า", mapUrl: "https://www.google.com/maps/search/?api=1&query=No.%20217%20Xiaoguan%20Beili%20Chaoyang%20Beijing", photos: ["./assets/photos/inchimney.jpg"] }
+    ]
+  },
+  day2: {
+    title: "Day 2 (อาทิตย์ 17 ม.ค. 2027) — แกนกลาง + Yan Wai Yan",
+    subtitle: "สาย 5 → สาย 7 → สาย 8 ไล่เส้นตรงไม่ย้อน แวะ Bathhouse Cafe ทางผ่าน แล้วยิงสาย 1 ไปดินเนอร์โชว์วังหลวง",
+    colorToken: "--chart-2",
+    fallbackColor: "#dc2626",
+    routeUrl: "https://www.google.com/maps/dir/?api=1&origin=Temple+of+Heaven+East+Gate+Beijing&destination=Xidian+Memory+Creative+Town+Chaoyang+Beijing&waypoints=Xi+Xinglong+Street+Dongcheng+Beijing%7CQianmen+Street+Beijing%7CLi+Qun+Roast+Duck+Restaurant+Beijing%7CJingshan+Park+Beijing%7CShichahai+Beijing%7C49+Dongbuyaqiao+Hutong+Dongcheng+Beijing%7CBeijing+Department+Store+255+Wangfujing+Street+Beijing&travelmode=transit",
+    stops: [
+      { num: "1", time: "08:15 – 10:00", name: "หอฟ้าเทียนถาน (Temple of Heaven)", cn: "天坛公园东门", lat: 39.882257, lon: 116.414569, transit: "สาย 1 → Dongdan ต่อสาย 5 ลง Tiantandongmen (天坛东门) Exit A", note: "ตัวหอเปิด 08:00–17:00 (เปิดวันอาทิตย์ / ปิดวันจันทร์) บัตรรวม ¥28", mapUrl: "https://www.google.com/maps/search/?api=1&query=Temple%20of%20Heaven%20East%20Gate%20Beijing", photos: ["./assets/photos/temple_of_heaven.jpg", "./assets/photos/temple_snow.jpg"] },
+      { num: "2", time: "10:15 – 10:45", name: "ถนนย่านลับ Xi Xinglong Street", cn: "西兴隆街", lat: 39.895906, lon: 116.403004, transit: "สาย 5 → Ciqikou ต่อสาย 7 ลง Qiaowan (桥湾) Exit B เดิน 300 ม.", note: "ถนนฮูท่งสุดชิค คาเฟ่และร้านบูทีคเพียบ เดินทะลุไป Qianmen ได้เลย", mapUrl: "https://www.google.com/maps/search/?api=1&query=Xi%20Xinglong%20Street%20Dongcheng%20Beijing", photos: ["./assets/photos/xi_xinglong.jpg"] },
+      { num: "3", time: "10:45 – 11:35", name: "Qianmen St & คาเฟ่หลังคา Berry Beans", cn: "Berry Beans(前门店) 朱家胡同7号", lat: 39.892291, lon: 116.386270, transit: "เดินต่อจาก Xi Xinglong ผ่าน Qianmen Street เข้าซอย Zhujia Hutong 7", note: "เปิด 10:00–22:00 • จิบกาแฟถ่ายรูปคู่หลังคากระเบื้องฮูท่ง", mapUrl: "https://www.google.com/maps/search/?api=1&query=No.%207%20Zhujia%20Hutong%20Xicheng%20Beijing", photos: ["./assets/photos/berry_beans.jpg", "./assets/photos/qianmen_night.jpg"] },
+      { num: "4", time: "11:45 – 13:00", name: "เป็ดปักกิ่งฮูท่ง Li Qun Roast Duck", cn: "利群烤鸭店(北翔凤胡同11号)", lat: 39.896309, lon: 116.399898, transit: "เดินเท้า ~10–12 นาทีเข้าซอย Beixiangfeng Hutong เลขที่ 11", note: "เปิด 11:00–22:00 • แนะนำจองล่วงหน้า โทร +86 10 6705 5578", mapUrl: "https://www.google.com/maps/search/?api=1&query=Li%20Qun%20Roast%20Duck%20Restaurant%20Beijing", photos: ["./assets/photos/li_qun.jpg"] },
+      { num: "5", time: "13:15 – 14:15", name: "สวนจิ่งซาน (Jingshan Park — วิววังต้องห้าม)", cn: "景山公园南门", lat: 39.922027, lon: 116.390626, transit: "สาย 8 จาก Qianmen ลง National Art Museum Exit A + Didi 5 นาที (หรือเดิน 15 นาที)", note: "เปิด 06:30–20:00 • ค่าเข้า ¥2 • วิวหลังคาทองพระราชวังต้องห้ามสวยสุดในปักกิ่ง", mapUrl: "https://www.google.com/maps/search/?api=1&query=Jingshan%20Park%20Beijing", photos: ["./assets/photos/jingshan_view.jpg", "./assets/photos/jingshan.jpg"] },
+      { num: "6", time: "14:30 – 15:15", name: "Shichahai & คาเฟ่กระจก Sugar Cafe", cn: "糖房咖啡(前海东沿22号)", lat: 39.936804, lon: 116.388574, transit: "จากประตูเหนือ Jingshan เดินขึ้นเหนือ ~15 นาที หรือ Didi 5 นาที", note: "เปิด 10:00–22:00+ • จุดเช็กอินกระจกกลมวิวทะเลสาบโฮ่วไห่", mapUrl: "https://www.google.com/maps/search/?api=1&query=22%20Qianhai%20Dongyan%20Xicheng%20Beijing", photos: ["./assets/photos/sugar_cafe.jpg", "./assets/photos/shichahai.jpg"] },
+      { num: "7", time: "15:20 – 16:10", timeHanfu: "15:15 – 15:40", name: "Voyage Coffee (Nanluoguxiang)", cn: "Voyage Coffee(东不压桥胡同49号)", lat: 39.933053, lon: 116.393372, transit: "เดินเท้า ~10 นาทีจาก Sugar Cafe เข้าซอย Dongbuyaqiao Hutong 49", note: "เปิด 10:00–18:00 (ปิด 6 โมงเย็น!) • คาเฟ่บ้านคอร์ทยาร์ดสุดสวย", mapUrl: "https://www.google.com/maps/search/?api=1&query=49%20Dongbuyaqiao%20Hutong%20Dongcheng%20Beijing", photos: ["./assets/photos/voyage_coffee.jpg", "./assets/photos/nanluoguxiang.jpg"] },
+      { num: "8", time: "16:25 – 17:15", timeHanfu: "ย้ายไป 21:00 / เช้าจันทร์", name: "Bathhouse Cafe (ห้างปักกิ่ง Wangfujing B2)", cn: "北京市百货大楼地下二层清华池咖啡", lat: 39.913144, lon: 116.405005, transit: "สาย 8 จาก Nanluoguxiang ลงใต้ 3 สถานี ลง Wangfujing (ทางผ่านเปลี่ยนสาย 1!)", note: "เปิด 10:00–21:30/22:00 • คาเฟ่โรงอาบน้ำย้อนยุคในโซน Heping Guoju ชั้น B2", mapUrl: "https://www.google.com/maps/search/?api=1&query=Beijing%20Department%20Store%20255%20Wangfujing%20Street%20Beijing", photos: ["./assets/photos/bathhouse_cafe.jpg"] },
+      { num: "9", time: "18:30 – 20:30 (ถึง 18:00)", timeHanfu: "16:30 แต่งชุด → โชว์ 18:30–20:30", name: "ดินเนอร์โชว์วังหลวง Yan Wai Yan", cn: "宴外宴(西店记忆文创小镇D8号楼)", lat: 39.898704, lon: 116.511762, transit: "สาย 1 ออกตะวันออก 6 สถานี ลง Sihui East (四惠东) Exit A South + Didi 5 นาที", note: "ต้องจองล่วงหน้า (Trip.com/Klook/KKday) • รอบอาทิตย์ 18:30–20:30 น.", mapUrl: "https://www.google.com/maps/search/?api=1&query=Xidian%20Memory%20Creative%20Town%20Chaoyang%20Beijing", photos: ["./assets/photos/yan_wai_yan.jpg"] },
+      { num: "N", opt: true, fromIdx: 8, time: "21:00 – 23:00+ (Option ค่ำ)", name: "เดินไฟกลางคืน Qianmen / Shichahai", cn: "前门大街", lat: 39.887925, lon: 116.392047, transit: "Didi 5 นาทีกลับ Sihui East → สาย 1 กลับใจกลางเมือง", note: "ถ่ายรูปซุ้มประตูไฟ Qianmen + ถังหูลู่/Heytea หรือต่อบาร์ริมทะเลสาบ Shichahai", mapUrl: "https://www.google.com/maps/search/?api=1&query=Qianmen%20Street%20Beijing", photos: ["./assets/photos/qianmen_night.jpg", "./assets/photos/shichahai.jpg"] }
+    ]
+  },
+  day3: {
+    title: "Day 3 (จันทร์ 18 ม.ค. 2027) — วันเวย์ Pop Mart → PEK",
+    subtitle: "เช็กเอาต์แล้วมุ่งตะวันออกเฉียงเหนือ ไม่ย้อนกลับโรงแรม ฝากกระเป๋าล็อกเกอร์หน้า Pop Mart → Airport Express ที่ Sanyuanqiao",
+    colorToken: "--chart-3",
+    fallbackColor: "#059669",
+    routeUrl: "https://www.google.com/maps/dir/?api=1&origin=Wangfujing+Subway+Station+Beijing&destination=Beijing+Capital+International+Airport+Terminal+3&waypoints=POP+LAND+Chaoyang+Park+Beijing%7CTaikoo+Li+Sanlitun+West+Beijing%7CSanyuanqiao+Station+Beijing&travelmode=transit",
+    stops: [
+      { num: "1", time: "09:00 – 09:45", name: "เช็กเอาต์โรงแรม Wangfujing", cn: "王府井", lat: 39.906950, lon: 116.405279, transit: "Didi พร้อมกระเป๋าไป Chaoyang Park West Gate 3 (~20–25 นาที) หรือสาย 1→14 ลง Zaoying Exit D", note: "ออกเดินทางพร้อมกระเป๋าเพื่อไม่ต้องย้อนกลับโรงแรม", mapUrl: "https://www.google.com/maps/search/?api=1&query=Wangfujing%20Subway%20Station%20Beijing", photos: ["./assets/photos/wangfujing.jpg"] },
+      { num: "2", time: "10:00 – 11:45", name: "Pop Mart City Park (Pop Land)", cn: "泡泡玛特城市乐园(朝阳公园西三门)", lat: 39.941235, lon: 116.472183, transit: "Chaoyang Park West Gate 3 • ฝากกระเป๋าใบใหญ่ที่ตู้ล็อกเกอร์หน้าทางเข้า", note: "เปิดวันจันทร์! 10:00–20:00 • บัตรเข้าชม ~¥98–¥128 (รวมเครื่องเล่น ~¥178–¥238)", mapUrl: "https://www.google.com/maps/search/?api=1&query=POP%20LAND%20Chaoyang%20Park%20Beijing", photos: ["./assets/photos/pop_mart.jpg"] },
+      { num: "3", time: "12:00 – 13:15", name: "ติ่มซำ 100 ปี Tao Tao Ju (Sanlitun)", cn: "陶陶居(三里屯太古里西区5层)", lat: 39.933377, lon: 116.446788, transit: "รับกระเป๋าจากล็อกเกอร์ Pop Mart → Didi 5–8 นาทีไป Taikoo Li West ชั้น 5", note: "เปิด 10:00–16:00 • ก๋วยเตี๋ยวหลอดกุ้งทอดแดง & ขนมจีบกุ้ง • แวะซื้อ Nintea Matcha ซ้ำได้", mapUrl: "https://www.google.com/maps/search/?api=1&query=Taikoo%20Li%20Sanlitun%20West%20Beijing", photos: ["./assets/photos/tao_tao_ju.jpg", "./assets/photos/sanlitun.jpg"] },
+      { num: "4", time: "13:20 – 13:45", name: "สถานี Sanyuanqiao (ต่อ Airport Express)", cn: "三元桥地铁站", lat: 39.961427, lon: 116.452871, transit: "สาย 10 จาก Tuanjiehu ขึ้นเหนือ 2 สถานี → Capital Airport Express (¥25, ~20–25 นาที)", note: "หรือเรียก Didi จากหน้า Taikoo Li ยิงตรง PEK Terminal 3 (~30–40 นาที)", mapUrl: "https://www.google.com/maps/search/?api=1&query=Sanyuanqiao%20Station%20Beijing", photos: ["./assets/photos/sanlitun.jpg"] },
+      { num: "5", time: "14:15 – 17:05", name: "สนามบินปักกิ่ง PEK Terminal 3 (TG615)", cn: "北京首都国际机场3号航站楼", lat: 40.051731, lon: 116.609442, transit: "ถึงสนามบิน ~14:10–14:20 เผื่อเวลาเช็กอิน & Tax Refund เกือบ 3 ชม.", note: "TG615 ออก 17:05 น. → ถึงสุวรรณภูมิ (BKK) 21:20 น.", mapUrl: "https://www.google.com/maps/search/?api=1&query=Beijing%20Capital%20International%20Airport%20Terminal%203", photos: ["./assets/photos/pek_t3.jpg"] }
+    ]
+  }
+};
+
+const CHECKLIST = [
+  "จองโรงแรม 2 คืน (16–18 ม.ค.) โซน Wangfujing / Dongdan / Qianmen",
+  "จองดินเนอร์โชว์ Yan Wai Yan (อาทิตย์ 17 ม.ค. รอบค่ำ 18:30 น.) ผ่าน Trip.com / Klook / KKday",
+  "จองบัตรเข้า Pop Mart City Park (จันทร์ 18 ม.ค.) ผ่าน Trip.com / Klook / WeChat",
+  "ผูกบัตร Universal Studios + Express Pass ในแอป Universal Beijing Resort",
+  "โทรจองโต๊ะเป็ดปักกิ่ง Li Qun Roast Duck (+86 10 6705 5578) ล่วงหน้า 1 วัน",
+  "ผูกบัตร Travel Card ใน Alipay + เปิดใช้งาน Beijing Subway Transport QR",
+  "โหลดแอป Amap (高德地图) และตั้งค่าภาษาอังกฤษสำหรับนำทางในปักกิ่ง",
+  "ซื้อ eSIM / Roaming ไทยที่ใช้งาน Google, LINE, IG ได้โดยไม่ต้องต่อ VPN",
+  "เตรียมชุดกันหนาวติดลบ (-7°C ถึง 2°C) + ถุงมือทัชสกรีน + แผ่นแปะร้อน + Power Bank มีฉลาก Wh ชัดเจน"
+];
+
+let currentTab = "day1";
+let selectedIdx = 0;
+let activeLayerKey = "transit";
+let mapLocked = false;
+
+let map = null;
+let routeLayerGroup = null;
+let markerRefs = [];
+let tileErrorCount = 0;
+let baseLayers = {};
+
+function getCssVar(name, fallback) {
+  const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  return v || fallback;
+}
+
+function ensureLeafletAndStart() {
+  if (typeof L !== "undefined") {
+    renderChecklist();
+    renderDay();
+    return;
+  }
+  const s = document.createElement("script");
+  s.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+  s.onload = () => { renderChecklist(); renderDay(); };
+  s.onerror = () => { renderChecklist(); renderDay(); };
+  document.head.appendChild(s);
+}
+
+function initLeaflet() {
+  if (map || typeof L === "undefined") return;
+  map = L.map("leafletMap", {
+    center: [39.915, 116.45],
+    zoom: 12,
+    zoomControl: true
+  });
+
+  baseLayers = {
+    transit: L.tileLayer("https://tileserver.memomaps.de/tilegen/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: "&copy; OpenStreetMap &amp; Memomaps (Transit)"
+    }),
+    osm: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: "&copy; OpenStreetMap contributors"
+    }),
+    sat: L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 19,
+      attribution: "Tiles &copy; Esri"
+    })
+  };
+
+  Object.values(baseLayers).forEach(layer => {
+    layer.on("tileerror", () => {
+      tileErrorCount++;
+      if (tileErrorCount >= 4) {
+        document.getElementById("offlineNotice").classList.remove("hidden");
+      }
+    });
+    layer.on("tileload", () => {
+      document.getElementById("offlineNotice").classList.add("hidden");
+    });
+  });
+
+  baseLayers.transit.addTo(map);
+  routeLayerGroup = L.layerGroup().addTo(map);
+}
+
+function toggleMapLock() {
+  if (!map) return;
+  mapLocked = !mapLocked;
+  const btn = document.getElementById("lockMapBtn");
+  if (mapLocked) {
+    map.dragging.disable();
+    map.touchZoom.disable();
+    map.scrollWheelZoom.disable();
+    btn.textContent = "🔒 ล็อกอยู่";
+    btn.classList.add("btn-primary");
+    btn.classList.remove("btn-outline");
+  } else {
+    map.dragging.enable();
+    map.touchZoom.enable();
+    map.scrollWheelZoom.enable();
+    btn.textContent = "🖐️ เลื่อนได้";
+    btn.classList.remove("btn-primary");
+    btn.classList.add("btn-outline");
+  }
+}
+
+function switchBaseLayer(key) {
+  activeLayerKey = key;
+  ["transit", "osm", "sat", "static"].forEach(k => {
+    document.getElementById("layer-" + k).dataset.active = (k === key ? "true" : "false");
+  });
+
+  const isStatic = key === "static";
+  document.getElementById("liveMapWrap").classList.toggle("hidden", isStatic);
+  document.getElementById("staticMapBox").classList.toggle("hidden", !isStatic);
+
+  if (!isStatic && map) {
+    Object.keys(baseLayers).forEach(k => {
+      if (map.hasLayer(baseLayers[k])) map.removeLayer(baseLayers[k]);
+    });
+    tileErrorCount = 0;
+    baseLayers[key].addTo(map);
+    setTimeout(() => map.invalidateSize(), 50);
+  }
+}
+
+function selectTab(tab) {
+  currentTab = tab;
+  selectedIdx = 0;
+  ["day1", "day2", "day3", "prep"].forEach(t => {
+    document.getElementById("tab-" + t).dataset.active = (t === tab ? "true" : "false");
+  });
+  const isPrep = tab === "prep";
+  document.getElementById("routeView").classList.toggle("hidden", isPrep);
+  document.getElementById("prepView").classList.toggle("hidden", !isPrep);
+  document.getElementById("prepView").classList.toggle("grid", isPrep);
+  document.getElementById("dayRouteLink").classList.toggle("hidden", isPrep);
+  if (!isPrep) {
+    renderDay();
+    if (map) setTimeout(() => map.invalidateSize(), 60);
+  }
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function stepStop(delta) {
+  const len = DAYS[currentTab].stops.length;
+  const next = (selectedIdx + delta + len) % len;
+  selectStop(next, true);
+}
+
+function renderDay() {
+  initLeaflet();
+  const day = DAYS[currentTab];
+  const isHanfu = currentTab === "day2" && document.getElementById("hanfuMode").checked;
+
+  document.getElementById("mapTitle").textContent = day.title;
+  document.getElementById("mapSubtitle").textContent = day.subtitle;
+  document.getElementById("dayRouteLink").href = day.routeUrl;
+  document.getElementById("staticMapImg").src = STATIC_MAPS[currentTab];
+
+  const hw = document.getElementById("hanfuToggleWrap");
+  hw.classList.toggle("hidden", currentTab !== "day2");
+  hw.classList.toggle("flex", currentTab === "day2");
+  document.getElementById("hanfuAlert").classList.toggle("hidden", !isHanfu);
+  document.getElementById("stopCountBadge").textContent = day.stops.length + " จุด";
+
+  const listEl = document.getElementById("stopList");
+  listEl.innerHTML = "";
+  const primaryCol = getCssVar(day.colorToken, day.fallbackColor);
+
+  day.stops.forEach((s, idx) => {
+    const t = (isHanfu && s.timeHanfu) ? s.timeHanfu : s.time;
+    const card = document.createElement("button");
+    card.type = "button";
+    card.dataset.selected = (idx === selectedIdx ? "true" : "false");
+    card.className = "stop-card w-full min-h-[64px] text-left rounded-xl border p-2.5 sm:p-3 flex items-center gap-3 cursor-pointer transition";
+    card.onclick = () => selectStop(idx, true);
+    const badgeColor = s.opt ? "#7c3aed" : primaryCol;
+    const thumb = (s.photos && s.photos[0]) || "";
+    card.innerHTML = `
+      <div class="relative shrink-0">
+        <img src="${thumb}" alt="" class="surf-card bdr-main w-14 h-14 rounded-lg object-cover border" />
+        <span style="background:${badgeColor}" class="absolute -top-1.5 -left-1.5 inline-flex items-center justify-center w-5 h-5 rounded-full text-[11px] font-bold text-white shadow">${s.num}</span>
+      </div>
+      <div class="min-w-0 flex-1 space-y-0.5">
+        <div class="flex items-start justify-between gap-2">
+          <span class="text-xs sm:text-sm font-bold leading-snug">${s.name}</span>
+          <span class="txt-muted text-[11px] font-mono shrink-0 pt-0.5">${t}</span>
+        </div>
+        <p class="txt-muted text-xs line-clamp-2 leading-snug">${s.transit}</p>
+      </div>
+    `;
+    listEl.appendChild(card);
+  });
+
+  renderLeafletRoute();
+  updateSpotlight();
+}
+
+function renderLeafletRoute() {
+  if (!map || !routeLayerGroup) return;
+  routeLayerGroup.clearLayers();
+  markerRefs = [];
+
+  const day = DAYS[currentTab];
+  const stops = day.stops;
+  const primaryCol = getCssVar(day.colorToken, day.fallbackColor);
+  const optCol = getCssVar("--chart-4", "#7c3aed");
+
+  const mainLatLngs = stops.filter(s => !s.opt).map(s => [s.lat, s.lon]);
+  if (mainLatLngs.length >= 2) {
+    L.polyline(mainLatLngs, { color: "#ffffff", weight: 8, opacity: 0.9 }).addTo(routeLayerGroup);
+    L.polyline(mainLatLngs, { color: primaryCol, weight: 4.5, opacity: 0.95 }).addTo(routeLayerGroup);
+  }
+
+  stops.forEach(s => {
+    if (!s.opt) return;
+    const fromStop = stops[s.fromIdx];
+    const seg = [[fromStop.lat, fromStop.lon], [s.lat, s.lon]];
+    L.polyline(seg, { color: "#ffffff", weight: 6.5, opacity: 0.85, dashArray: "8, 7" }).addTo(routeLayerGroup);
+    L.polyline(seg, { color: optCol, weight: 3.5, opacity: 0.95, dashArray: "8, 7" }).addTo(routeLayerGroup);
+  });
+
+  stops.forEach((s, idx) => {
+    const col = s.opt ? optCol : primaryCol;
+    const isSel = idx === selectedIdx;
+    const size = isSel ? 34 : 28;
+    const icon = L.divIcon({
+      className: "",
+      html: `<div class="pin-marker ${isSel ? "selected" : ""}" style="width:${size}px;height:${size}px;background:${col};font-size:${isSel ? 13 : 12}px;">${s.num}</div>`,
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2],
+      popupAnchor: [0, -size / 2]
+    });
+
+    const marker = L.marker([s.lat, s.lon], { icon, zIndexOffset: isSel ? 500 : 100 }).addTo(routeLayerGroup);
+    const thumb = (s.photos && s.photos[0]) || "";
+    marker.bindPopup(`
+      <div style="min-width:190px;max-width:225px;">
+        ${thumb ? `<img src="${thumb}" style="width:100%;height:96px;object-fit:cover;border-radius:8px;margin-bottom:6px;border:1px solid #e2e8f0;" />` : ""}
+        <div style="font-weight:700;color:#0f172a;margin-bottom:2px;">${s.num}. ${s.name}</div>
+        <div style="color:#475569;font-size:11px;margin-bottom:8px;">${s.cn}</div>
+        <a href="${s.mapUrl}" target="_blank" rel="noopener" style="display:inline-block;padding:6px 10px;border-radius:8px;background:${col};color:#fff;font-weight:600;font-size:12px;text-decoration:none;">เปิด Google Maps ↗</a>
+      </div>
+    `);
+    marker.on("click", () => selectStop(idx, false));
+    markerRefs.push(marker);
+  });
+
+  fitCurrentDayBounds();
+}
+
+function fitCurrentDayBounds() {
+  if (!map) return;
+  const stops = DAYS[currentTab].stops;
+  const bounds = L.latLngBounds(stops.map(s => [s.lat, s.lon]));
+  map.fitBounds(bounds, { padding: [30, 30], maxZoom: 14 });
+}
+
+function selectStop(idx, panAndOpen) {
+  selectedIdx = idx;
+  updateSpotlight();
+  renderListSelection();
+
+  const day = DAYS[currentTab];
+  const primaryCol = getCssVar(day.colorToken, day.fallbackColor);
+  const optCol = getCssVar("--chart-4", "#7c3aed");
+  markerRefs.forEach((m, i) => {
+    const s = day.stops[i];
+    const col = s.opt ? optCol : primaryCol;
+    const isSel = i === selectedIdx;
+    const size = isSel ? 34 : 28;
+    m.setIcon(L.divIcon({
+      className: "",
+      html: `<div class="pin-marker ${isSel ? "selected" : ""}" style="width:${size}px;height:${size}px;background:${col};font-size:${isSel ? 13 : 12}px;">${s.num}</div>`,
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2],
+      popupAnchor: [0, -size / 2]
+    }));
+    m.setZIndexOffset(isSel ? 500 : 100);
+  });
+
+  if (panAndOpen && map && markerRefs[idx]) {
+    const s = day.stops[idx];
+    const targetZoom = Math.max(map.getZoom(), 14);
+    map.flyTo([s.lat, s.lon], targetZoom, { duration: 0.5 });
+    markerRefs[idx].openPopup();
+  }
+}
+
+function zoomToCurrentStop() {
+  if (activeLayerKey === "static") switchBaseLayer("transit");
+  if (!map) return;
+  const s = DAYS[currentTab].stops[selectedIdx];
+  map.flyTo([s.lat, s.lon], 16, { duration: 0.6 });
+  if (markerRefs[selectedIdx]) markerRefs[selectedIdx].openPopup();
+  if (window.innerWidth < 1024) {
+    document.getElementById("liveMapWrap").scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+}
+
+function renderListSelection() {
+  const cards = document.querySelectorAll("#stopList .stop-card");
+  cards.forEach((c, idx) => { c.dataset.selected = (idx === selectedIdx ? "true" : "false"); });
+}
+
+function updateSpotlight() {
+  const day = DAYS[currentTab];
+  const s = day.stops[selectedIdx] || day.stops[0];
+  const isHanfu = currentTab === "day2" && document.getElementById("hanfuMode").checked;
+  const badgeColor = s.opt ? "#7c3aed" : getCssVar(day.colorToken, day.fallbackColor);
+
+  const badge = document.getElementById("spotBadge");
+  badge.textContent = s.num;
+  badge.style.background = badgeColor;
+  document.getElementById("stepCounter").textContent = (selectedIdx + 1) + " / " + day.stops.length;
+  document.getElementById("spotTime").textContent = (isHanfu && s.timeHanfu) ? s.timeHanfu : s.time;
+  document.getElementById("spotName").textContent = s.name;
+  document.getElementById("spotCn").textContent = s.cn;
+  document.getElementById("spotTransit").textContent = s.transit;
+  document.getElementById("spotNote").textContent = s.note;
+  document.getElementById("spotMapBtn").href = s.mapUrl;
+
+  const mainImg = document.getElementById("spotMainImg");
+  const photos = s.photos || [];
+  mainImg.src = photos[0] || "";
+  const extraWrap = document.getElementById("spotExtraThumbs");
+  extraWrap.innerHTML = "";
+  if (photos.length > 1) {
+    photos.forEach((p, idx) => {
+      const th = document.createElement("img");
+      th.src = p;
+      th.alt = "";
+      th.style.borderColor = idx === 0 ? badgeColor : "";
+      th.className = "bdr-main w-12 h-12 sm:w-10 sm:h-10 rounded-lg object-cover border-2 cursor-pointer shrink-0 " + (idx === 0 ? "" : "opacity-75 hover:opacity-100");
+      th.onclick = () => {
+        mainImg.src = p;
+        extraWrap.querySelectorAll("img").forEach((el, j) => {
+          el.style.borderColor = j === idx ? badgeColor : "";
+          el.className = "bdr-main w-12 h-12 sm:w-10 sm:h-10 rounded-lg object-cover border-2 cursor-pointer shrink-0 " + (j === idx ? "" : "opacity-75 hover:opacity-100");
+        });
+      };
+      extraWrap.appendChild(th);
+    });
+  }
+}
+
+function copyCurrentCn() {
+  const s = DAYS[currentTab].stops[selectedIdx];
+  const showToast = (msg) => {
+    const t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.remove("hidden");
+    setTimeout(() => t.classList.add("hidden"), 2200);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(s.cn).then(() => showToast("คัดลอกแล้ว: " + s.cn)).catch(() => fallbackCopy(s.cn, showToast));
+  } else {
+    fallbackCopy(s.cn, showToast);
+  }
+}
+
+function fallbackCopy(text, cb) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); cb("คัดลอกแล้ว: " + text); } catch (_) {}
+  document.body.removeChild(ta);
+}
+
+function openLightbox(src, caption) {
+  document.getElementById("lightboxImg").src = src;
+  document.getElementById("lightboxCap").textContent = caption || "";
+  const lb = document.getElementById("lightbox");
+  lb.classList.remove("hidden");
+  lb.classList.add("flex");
+}
+function closeLightbox() {
+  const lb = document.getElementById("lightbox");
+  lb.classList.add("hidden");
+  lb.classList.remove("flex");
+}
+window.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
+
+function renderChecklist() {
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem("bj2027_checks") || "{}"); } catch (_) {}
+  const wrap = document.getElementById("checklistItems");
+  wrap.innerHTML = "";
+  let done = 0;
+  CHECKLIST.forEach((item, idx) => {
+    const checked = !!saved[idx];
+    if (checked) done++;
+    const row = document.createElement("label");
+    row.className = "surf-content flex items-start gap-3 p-3 rounded-xl border cursor-pointer text-xs sm:text-[13px] leading-relaxed";
+    row.innerHTML = `<input type="checkbox" ${checked ? "checked" : ""} class="mt-0.5 w-5 h-5 shrink-0 accent-blue-600" /> <span class="${checked ? "line-through txt-muted" : ""}">${item}</span>`;
+    row.querySelector("input").addEventListener("change", (ev) => {
+      saved[idx] = ev.target.checked;
+      try { localStorage.setItem("bj2027_checks", JSON.stringify(saved)); } catch (_) {}
+      renderChecklist();
+    });
+    wrap.appendChild(row);
+  });
+  document.getElementById("checkProgress").textContent = done + "/" + CHECKLIST.length;
+}
+
+ensureLeafletAndStart();
+</script>
+</body>
+</html>
