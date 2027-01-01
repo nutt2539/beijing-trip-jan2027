@@ -1,16 +1,11 @@
-# Beijing Trip Jan 2027 — V2 Unseen & Local Edition (16–18 ม.ค. 2570)
+# Beijing Trip Jan 2027 — V3 Final Lock (16–18 ม.ค. 2570)
 
-Interactive Beijing Subway & Route Explorer for a 3-day winter trip (16–18 Jan 2027), upgraded in **V2** for **Instagrammable, Unseen Winter & Ultra-Local Beijing food** (zero backtracking).
+Interactive Beijing Subway & Route Explorer for a 3-day winter trip (16–18 Jan 2027), updated to **V3** with **Nintea Matcha Panda**, **Red Brick Art Museum**, **Shichahai Natural Ice Rink**, and **Beixinqiao Luzhu Old Shop**.
 
 - **Live Web App (Mobile-Friendly):** https://nutt2539.github.io/beijing-trip-jan2027/
 - **Full Itinerary & Tables:** [ITINERARY.md](./ITINERARY.md)
 
-## Features
-- **Fast Mobile-First Interactive Map (Leaflet):** Pure static CSS (zero Tailwind CDN lag), switchable between OpenStreetMap street/hutong detail, Beijing Transit/Subway lines, Esri Satellite, and offline route overview JPEG/PNG maps.
-- **One-Hand Controls:** Sticky 4-tab bar, horizontal stop quick-jump strip, Prev/Next stepper, map scroll lock toggle, Day 2 Hanfu timing toggle (automatically shifts Nanmen Hotpot to 21:00), and one-tap Chinese name copy for Amap/Didi.
-- **Confirmed Hotel (16–18 Jan):** `Qiuguo Courtyard Hotel - Guomao Dawang Road Branch` (near Dawanglu Station, Line 1 & 14)
-
-## V2 Route Overview
-- **Day 1 (Sat 16 Jan):** PEK T3 → Qiuguo Hotel (Dawanglu) → **Universal Studios Beijing (Express)** → China World Mall 6F Free CBD Viewpoint → Sanlitun Night Architecture → **Hu Teahouse White-Tea Hotpot (24h)** → optional **InChimney Cocktail Bar**.
-- **Day 2 (Sun 17 Jan):** Qiuguo Hotel → **Temple of Heaven** → **Old Beijing Zhajiangmian King** (Michelin 7 yrs, 9-compartment topping tray) → **Xi Xinglong St** → **Berry Beans Rooftop** → **Jingshan Park** → **Shichahai Natural Ice Rink + Sugar Cafe** → **Nanmen Copper-Pot Hotpot (Houhai)** → **Yan Wai Yan Imperial Banquet Show** (2 stops from hotel on Line 1).
-- **Day 3 (Mon 18 Jan):** Qiuguo Hotel Checkout → Luggage Drop at **Beixinqiao Station** (Airport Express hub) → **Beiluoguxiang** morning hutong & indie cafes → **Wudaoying Hutong** (open Mondays) → **Hu Da Mala Crayfish** (Guijie 24h, 55m from Beixinqiao) → pickup bags → **Capital Airport Express** direct to PEK T3.
+## V3 Route Overview
+- **Day 1 (Sat 16 Jan):** PEK T3 → Qiuguo Hotel (Dawanglu) → **Universal Studios Beijing (Express)** → China World Mall 6F Free CBD Viewpoint → Sanlitun Taikoo Li + **Nintea Matcha (`抹竹熊猫` Matcha Panda)** → **Hu Teahouse White-Tea Hotpot (24h)** → optional **InChimney Cocktail Bar**.
+- **Day 2 (Sun 17 Jan):** Qiuguo Hotel → **Temple of Heaven** → **Old Beijing Zhajiangmian King** (Michelin 7 yrs) → **Xi Xinglong St** → **Berry Beans Rooftop** → **Jingshan Park** → **Shichahai Natural Ice Rink + Sugar Cafe** → **Red Brick Art Museum** (`15:35–16:30`, last entry `17:00`, closed Mondays!) → **Yan Wai Yan Imperial Banquet Show** → optional late supper **Nanmen Copper-Pot Hotpot (Houhai, closes `23:00`)**.
+- **Day 3 (Mon 18 Jan):** Qiuguo Hotel Checkout → Luggage Drop at **Beixinqiao Station** (Airport Express hub) → **Beiluoguxiang** morning hutong & indie cafes → **Wudaoying Hutong** (open Mondays) → **`北新桥卤煮老店` (Beixinqiao Luzhu Old Shop)** (~150m south of Exit B, open daily `07:30–04:00`) → pickup bags → **Capital Airport Express** direct to PEK T3.
