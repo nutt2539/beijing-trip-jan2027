@@ -4,7 +4,7 @@
 > **สรุปโครงทริปที่ล็อกไว้ตรงกัน:**
 > - **ขาไป (TG674):** กรุงเทพฯ (BKK) ศุกร์ 15 ม.ค. 2027 `23:40` → ปักกิ่ง (PEK Terminal 3) **เสาร์ 16 ม.ค. 2027 `05:20`**
 > - **ขากลับ (TG615):** ปักกิ่ง (PEK Terminal 3) **จันทร์ 18 ม.ค. 2027 `17:05`** → กรุงเทพฯ (BKK) `21:20` *(ควรออกจากตัวเมืองไม่เกิน ~13:15–13:30 น.)*
-> - **ฐานที่พักแนะนำ:** โซน **Wangfujing (王府井) / Dongdan / Chongwenmen / Qianmen** (จุดตัดรถไฟฟ้าสาย 1, 2, 5, 7, 8 — นั่งสาย 1 หรือสาย 7 ยิงตรง Universal Studios ได้โดยไม่ต้องเปลี่ยนสาย)
+> - **ที่พักที่จองแล้ว (16–18 ม.ค. 2027):** **Qiuguo Courtyard Hotel - Guomao Dawang Road Branch** (`秋果庭院酒店 · 北京国贸大望路地铁站店` — 西大望路下甸厂坡村16号广通惠河产业园103号) • ใกล้สถานี **Dawanglu (大望路站)** สาย 1 & สาย 14 (เดิน ~5–8 นาที) และใกล้ **Jiulongshan** สาย 7 & 14
 > - **ธีมหลัก:** เสาร์ลุย **Universal Studios (Express)** + เย็น/ดึกโซน **CBD & Sanlitun** | อาทิตย์ไล่ **แกนกลางใต้→เหนือ (หอฟ้าเทียนถาน + เฉียนเหมิน + Jingshan + ฮูท่ง/คาเฟ่ดัง + Bathhouse Cafe)** ปิดท้ายโชว์วังหลวง **Yan Wai Yan** | จันทร์เช้าเส้นวันเวย์ **Pop Mart City Park + ติ่มซำ Tao Tao Ju → สนามบิน PEK** (ไม่ย้อนกลับโรงแรม!)
 
 ---
@@ -30,11 +30,11 @@
 
 | ลำดับ | เวลา | สถานที่ (ไทย / อังกฤษ) | ชื่อจีน (ก๊อปปี้ลง Amap / Didi) | รถไฟฟ้า / การเดินทาง | เวลาเปิด-ปิด & โน้ตสำคัญ | หมุด Google Maps |
 | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **1** | 05:20 – 06:22 | **สนามบินปักกิ่ง PEK Terminal 3** | `北京首都国际机场3号航站楼` | ลงเครื่อง TG674 ผ่าน ตม. เดินไปสถานี **Capital Airport Express** ชั้น 2 อาคารจอดรถ T3 | รถไฟเข้าเมืองขบวนแรกออก **06:22 น.** ค่าโดยสาร **¥25** (~25–30 นาทีถึง Dongzhimen/Beixinqiao) | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Beijing%20Capital%20International%20Airport%20Terminal%203) |
-| **2** | 07:30 – 09:00 | **โซนโรงแรม Wangfujing (ฝากกระเป๋า)** | `王府井地铁站` | Airport Express → ลง **Beixinqiao** ต่อ **สาย 5** (3 สถานี) ลง `Dongdan` ต่อ **สาย 1** (1 สถานี) ลง `Wangfujing` | ฝากกระเป๋าเดินทางที่ล็อบบี้โรงแรม ล้างหน้าเปลี่ยนชุดกันหนาวเต็มสตรีม + หาอาหารเช้ารองท้อง | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Wangfujing%20Subway%20Station%20Beijing) |
-| **3** | 10:00 – 18:00 | **Universal Studios Beijing** | `北京环球度假区` | **สาย 1 (Batong)** จาก `Wangfujing` ยิงตรงไม่ต้องเปลี่ยนสายถึงปลายทาง **Universal Resort (环球度假区站)** (~50–55 นาที, ~¥6) | ช่วง ม.ค. เปิดราว **09:00/10:00 – 19:00/20:00** (เช็กในแอป UBR วันจริง) มี **Express** แล้วเข้า ~10:00 เก็บครบสบาย! สลับเล่น Indoor (Kung Fu Panda/Harry Potter) คลายหนาว | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Beijing) |
-| **4** | 18:45 – 19:30 | **China World Mall Rooftop (วิว CBD ฟรี)** | `国贸商城北区6层露台` | **สาย 1** ขากลับเข้าเมือง ลง **Guomao (国贸站)** (~40 นาที) ขึ้นลิฟต์โซน **North District (北区 / Phase 3) ชั้น 6** | เปิด **10:00 – 22:00** • **เข้าฟรี!** วิวตึก CCTV ("กางเกงยักษ์") และตึก China Zun เปิดไฟกลางคืนสวยมาก | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=China%20World%20Mall%20Beijing%20Guomao) |
-| **5** | 19:45 – 22:15 | **ย่าน Sanlitun Taikoo Li (ช้อป + มื้อเย็น + มัทฉะ)** | `三里屯太古里西区` | จาก `Guomao` นั่ง **สาย 10** ขึ้นเหนือ 2 สถานี ลง **Tuanjiehu (团结湖站)** ทางออก A เดิน ~7–8 นาที | ลานตึกกระจกคลื่น LV + แบรนด์สตรีท & ของหายาก • ร้านค้าเปิดถึง **22:00** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Taikoo%20Li%20Sanlitun%20Beijing) |
+| **1** | 05:20 – 06:22 | **สนามบินปักกิ่ง PEK Terminal 3** | `北京首都国际机场3号航站楼` | ลงเครื่อง TG674 ผ่าน ตม. เดินไปสถานี **Capital Airport Express** ชั้น 2 อาคารจอดรถ T3 | รถไฟเข้าเมืองขบวนแรกออก **06:22 น.** ค่าโดยสาร **¥25** (~25–30 นาทีถึง Sanyuanqiao) หรือ Didi ตรงโรงแรม ~35–45 นาที | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Beijing%20Capital%20International%20Airport%20Terminal%203) |
+| **2** | 07:30 – 09:00 | **Qiuguo Courtyard Hotel (Dawanglu — ฝากกระเป๋า)** | `秋果庭院酒店(北京国贸大望路地铁站店)` / `西大望路下甸厂坡村16号` | Airport Express ลง **Sanyuanqiao** → **สาย 10** (ลงใต้ 7 สถานี) → `Guomao` → **สาย 1** (1 สถานี) ลง **Dawanglu (大望路) ทางออก E (มีลิฟต์)** หรือ **B/C** เดิน ~800 ม. | ฝากกระเป๋าเดินทางที่ล็อบบี้โรงแรม เปลี่ยนชุดกันหนาว + หาอาหารเช้า • *ถ้ามีกระเป๋าใบใหญ่กด Didi จากทางออกสถานีแค่ 3–5 นาทีถึงหน้าโรงแรม* | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=No.%2016%20Xidawang%20Road%20Chaoyang%20Beijing) |
+| **3** | 10:00 – 18:00 | **Universal Studios Beijing** | `北京环球度假区` | เดินไปขึ้น **สาย 1 (Batong)** ที่ **Dawanglu (大望路)** ยิงตรงไม่ต้องเปลี่ยนสายถึงปลายทาง **Universal Resort (环球度假区站)** (~40–45 นาที!) | ใกล้กว่าพักใจกลางเมือง ~15 นาที! • เปิด ม.ค. ราว **09:00/10:00–19:00/20:00** • มี Express แล้วเดินชิล สลับเข้า Indoor คลายหนาว | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Beijing) |
+| **4** | 18:45 – 19:30 | **China World Mall Rooftop (วิว CBD ฟรี)** | `国贸商城北区6层露台` | **สาย 1** ขากลับเข้าเมือง ผ่าน `Dawanglu` ไปลง **Guomao (国贸站)** (แค่เลยโรงแรม 1 สถานี!) ขึ้นลิฟต์โซน **North District ชั้น 6** | เปิด **10:00 – 22:00** • **เข้าฟรี!** วิวตึก CCTV ("กางเกงยักษ์") และ China Zun เปิดไฟกลางคืนสวยมาก | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=China%20World%20Mall%20Beijing%20Guomao) |
+| **5** | 19:45 – 22:15 | **ย่าน Sanlitun Taikoo Li (ช้อป + มื้อเย็น + มัทฉะ)** | `三里屯太古里西区` | จาก `Guomao` นั่ง **สาย 10** ขึ้นเหนือ 2 สถานี ลง **Tuanjiehu (团结湖站)** ทางออก A เดิน ~7–8 นาที • *ขากลับโรงแรมเรียก Didi แค่ ~10–15 นาที (~4 กม.)* | ลานตึกกระจกคลื่น LV + แบรนด์สตรีท & ของหายาก • ร้านค้าเปิดถึง **22:00** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Taikoo%20Li%20Sanlitun%20Beijing) |
 | ↳ | *มื้อเย็น* | **Fei Da Chu (เฟ่ยต้าจู๋)** *(หรือ Xiao DaDong)* | `费大厨辣椒炒肉(三里屯太古里西区店)` | อยู่ **ชั้น 4 โซน Taikoo Li West** *(ส่วน `小大董 Xiao DaDong` ก็อยู่ใน Taikoo Li เช่นกัน)* | แนะนำ **Fei Da Chu** หมูผัดพริกหยวกกระทะร้อน (เก็บเป็ดปักกิ่งไว้กิน `Li Qun` เที่ยงวันอาทิตย์ หรือถ้าชอบเป็ดสไตล์โมเดิร์นก็เลือก `Xiao DaDong` คืนนี้ได้เลย) | [Fei Da Chu](https://www.google.com/maps/search/?api=1&query=Fei%20Da%20Chu%20Taikoo%20Li%20West%20Sanlitun%20Beijing) / [Xiao DaDong](https://www.google.com/maps/search/?api=1&query=Xiao%20DaDong%20Taikoo%20Li%20Sanlitun%20Beijing) |
 | ↳ | *ของหวาน* | **Nintea Matcha (มัทฉะแพนด้า)** | `九十葉抹茶与茶(三里屯太古里店)` | อยู่ในย่าน **Taikoo Li Sanlitun** (โซน South/Streetfront) | เปิด **10:00 – 22:00** • ห้ามพลาด **Matcha Panda (`抹竹熊猫`)** และเจลาโตมัทฉะเข้มข้นหลายระดับ | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Taikoo%20Li%20Sanlitun%20South%20Beijing) |
 | **A** | 22:15+ *(สายดึก)* | **Hu Teahouse Hotpot (หม้อไฟชาขาว 24 ชม.)** | `壶茶馆火锅(三里屯SOHO店)` | เดินข้ามถนนจาก Taikoo Li ~5 นาทีไป **Sanlitun SOHO อาคาร 1 ชั้น 3 ห้อง 1308** | เปิด **24 ชั่วโมง!** ซุปเห็ดชาขาวหอมๆ คู่ซุปหม่าล่า เหมาะซดร้อนๆ คลายหนาวรอบดึก | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Sanlitun%20SOHO%20Building%201%20Beijing) |
@@ -74,7 +74,8 @@
 
 | ลำดับ | เวลา | สถานที่ (ไทย / อังกฤษ) | ชื่อจีน (ก๊อปปี้ลง Amap / Didi) | รถไฟฟ้า / การเดินทาง | เวลาเปิด-ปิด & โน้ตสำคัญ | หมุด Google Maps |
 | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **1** | 08:15 – 10:00 | **หอฟ้าเทียนถาน (Temple of Heaven)** | `天坛公园东门` | จาก `Wangfujing` นั่ง **สาย 1** (1 สถานี) → `Dongdan` ต่อ **สาย 5** ลงใต้ 3 สถานี ลง **Tiantandongmen (天坛东门站) ทางออก A** | ตัวสวน 06:30–22:00 • **ตัวหอสักการะ (祈年殿) เปิด 08:00–17:00** *(เปิดวันอาทิตย์ / ปิดวันจันทร์!)* บัตรรวม Combined Ticket **¥28** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Temple%20of%20Heaven%20East%20Gate%20Beijing) |
+| **0** | 08:00 – 08:25 | **ออกจาก Qiuguo Courtyard Hotel** | `秋果庭院酒店(北京国贸大望路地铁站店)` | เดิน/Didi ไปสถานี **Dawanglu (สาย 14 ลงใต้ 1 สถานี)** → `Jiulongshan` ต่อ **สาย 7** (4 สถานี) → `Ciqikou` ต่อ **สาย 5** (1 สถานี) ลง **Tiantandongmen** | ออกจากโรงแรม 08:00 น. ใช้เวลา ~25–30 นาทีถึงหน้าประตูตะวันออกหอฟ้าเทียนถาน | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=No.%2016%20Xidawang%20Road%20Chaoyang%20Beijing) |
+| **1** | 08:30 – 10:00 | **หอฟ้าเทียนถาน (Temple of Heaven)** | `天坛公园东门` | ออก **Tiantandongmen (天坛东门站) ทางออก A** ถึงหน้าประตูตะวันออกทันที | ตัวสวน 06:30–22:00 • **ตัวหอสักการะ (祈年殿) เปิด 08:00–17:00** *(เปิดวันอาทิตย์ / ปิดวันจันทร์!)* บัตรรวม Combined Ticket **¥28** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Temple%20of%20Heaven%20East%20Gate%20Beijing) |
 | **2** | 10:15 – 10:45 | **ถนนย่านลับ Xi Xinglong Street** | `西兴隆街` | จาก `Tiantandongmen` นั่ง **สาย 5** (1 สถานี) → `Ciqikou` ต่อ **สาย 7** (1 สถานี) ลง **Qiaowan (桥湾站) ทางออก B** เดิน ~300 ม. | ถนนฮูท่งรีโนเวตสุดชิค ร้านบูทีค-คาเฟ่เพียบ มู้ดหน้าหนาวถ่ายรูปสวยมาก แล้วเดินทะลุต่อไปฝั่ง Qianmen ได้เลย | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Xi%20Xinglong%20Street%20Dongcheng%20Beijing) |
 | **3** | 10:45 – 11:35 | **Qianmen Street & คาเฟ่หลังคา Berry Beans** | `前门大街` / `Berry Beans(前门店) 朱家胡同7号` | เดินต่อจากปลายตะวันตกของ Xi Xinglong Street เข้า **Qianmen Street** แล้วเลี้ยวเข้าซอย **Zhujia Hutong เลขที่ 7** (~10 นาที) | **Berry Beans** เปิด **10:00 – 22:00** • ไฮไลต์คือระเบียงดาดฟ้านั่งจิบกาแฟถ่ายรูปคู่หลังคากระเบื้องเทาฮูท่ง | [Qianmen](https://www.google.com/maps/search/?api=1&query=Qianmen%20Street%20Beijing) / [Berry Beans](https://www.google.com/maps/search/?api=1&query=No.%207%20Zhujia%20Hutong%20Xicheng%20Beijing) |
 | **4** | 11:45 – 13:00 | **เป็ดปักกิ่งในฮูท่ง Li Qun Roast Duck** | `利群烤鸭店(北翔凤胡同11号)` | เดินเท้าจากโซน Qianmen ~10–12 นาที เข้าซอย **Beixiangfeng Hutong เลขที่ 11** *(อยู่ฝั่งตะวันออกของ Qianmen)* | เปิด **11:00 – 22:00** • ร้านเก่าแก่ในบ้านคอร์ทยาร์ด แนะนำ **โทรจองล่วงหน้า `+86 10 6705 5578`** *(ถ้าคิวเต็มเปลี่ยนเป็นเดินกินสตรีทฟู้ด Qianmen ได้)* | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Li%20Qun%20Roast%20Duck%20Restaurant%20Beijing) |
@@ -82,7 +83,7 @@
 | **6** | 14:30 – 15:20 | **ทะเลสาบ Shichahai / Houhai & Sugar Cafe** | `糖房咖啡(前海东沿22号)` | จากประตูเหนือ Jingshan เดินขึ้นเหนือเลียบถนนเข้าโซนทะเลสาบ **Shichahai** (~15 นาที หรือ Didi 5 นาที) ไปเลขที่ 22 Qianhai Dongyan | **Sugar Cafe (`糖房咖啡`)** เปิด **10:00 – 22:00+** • ขึ้นระเบียงถ่ายรูปกระจกกลมกรอบแดงวิวทะเลสาบโฮ่วไห่ | [Shichahai](https://www.google.com/maps/search/?api=1&query=Shichahai%20Beijing) / [Sugar Cafe](https://www.google.com/maps/search/?api=1&query=22%20Qianhai%20Dongyan%20Xicheng%20Beijing) |
 | **7** | 15:30 – 16:15 | **Voyage Coffee (คอร์ทยาร์ด Nanluoguxiang)** | `Voyage Coffee(东不压桥胡同49号)` | เดินเท้า ~10 นาทีจาก Sugar Cafe ข้ามคลอง Yuhe เข้าซอย **Dongbuyaqiao Hutong เลขที่ 49** (ติดถนน Nanluoguxiang) | เปิด **10:00 – 18:00** (**ปิด 6 โมงเย็น!** จัดมารอบบ่ายจึงทันเป๊ะ) • เดินผ่านถนน Nanluoguxiang แวะดูร้าน `尹三豆汁` (เลขที่ 20) ได้ด้วย | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=49%20Dongbuyaqiao%20Hutong%20Dongcheng%20Beijing) |
 | **8** | 16:25 – 17:15 | **Bathhouse Cafe (คาเฟ่โรงอาบน้ำ ห้างปักกิ่ง B2)** | `北京市百货大楼地下二层清华池咖啡` | จาก **Nanluoguxiang (南锣鼓巷站)** นั่ง **สาย 8** ลงใต้ 3 สถานี ลง **Wangfujing (王府井站)** (หรือ `Jinyu Hutong`) เดินเข้า **ชั้น B2 ห้าง Beijing Dept Store** โซน `和平菓局` | เปิด **10:00 – 21:30/22:00** • ทางผ่านเปลี่ยนจากสาย 8 เป็นสาย 1 พอดีเป๊ะ! *(งดแวะรอบนี้ถ้าแต่งชุด Yan Wai Yan 16:30)* | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Beijing%20Department%20Store%20255%20Wangfujing%20Street%20Beijing) |
-| **9** | 18:30 – 20:30 | **ดินเนอร์โชว์วังหลวง Yan Wai Yan (宴外宴)** | `宴外宴(西店记忆文创小镇D8号楼)` | ขึ้น **สาย 1** จาก `Wangfujing` ออกตะวันออก 6 สถานี ลง **Sihui East (四惠东站) ทางออก A South** (~20 นาที) → ต่อ **Didi 5 นาที** | **รอบค่ำวันอาทิตย์: 18:30 – 20:30 น.** (เช็กอินปกติ **18:00** / แต่งชุดฮั่นฝู **16:30**) • **ต้องจองล่วงหน้าผ่าน Trip.com / Klook / KKday!** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Xidian%20Memory%20Creative%20Town%20Chaoyang%20Beijing) |
+| **9** | 18:30 – 20:30 | **ดินเนอร์โชว์วังหลวง Yan Wai Yan (宴外宴)** | `宴外宴(西店记忆文创小镇D8号楼)` | ขึ้น **สาย 1** จาก `Wangfujing` ออกตะวันออก 6 สถานี (ผ่าน `Dawanglu`) ลง **Sihui East (四惠东站) ทางออก A South** → ต่อ **Didi 5 นาที** | **รอบค่ำวันอาทิตย์: 18:30 – 20:30 น.** (เช็กอินปกติ **18:00** / แต่งชุดฮั่นฝู **16:30**) • **อยู่ห่างโรงแรมแค่ 2 สถานีสาย 1 (~6 นาที)!** จบโชว์แล้วแวะเอาของเก็บห้องก่อนออกไปเดินไฟต่อได้สบาย | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Xidian%20Memory%20Creative%20Town%20Chaoyang%20Beijing) |
 | **N** | 21:00 – 23:00+ *(สายดึก)* | **เดินเล่นไฟกลางคืน (Qianmen / Shichahai / หรือบาร์)** | `前门大街` / `什刹海` | นั่ง Didi 5 นาทีกลับ `Sihui East` → **สาย 1** กลับใจกลางเมืองลง `Wangfujing` / `Tian'anmen East` หรือ Didi ตรง | ปิดท้ายคืนวันอาทิตย์ด้วยไฟซุ้มประตู `正阳门` ถนน Qianmen (กินถังหูลู่/Heytea) หรือบาร์ริมทะเลสาบ Shichahai / เก็บตก `InChimney` หรือ `Hu Teahouse 24 ชม.` ถ้าคืนเสาร์ยังไม่ได้ไป! | [Qianmen](https://www.google.com/maps/search/?api=1&query=Qianmen%20Street%20Beijing) / [Shichahai](https://www.google.com/maps/search/?api=1&query=Shichahai%20Beijing) |
 
 #### ภาพตัวอย่างสถานที่จริง — Day 2
@@ -118,7 +119,7 @@
 
 | ลำดับ | เวลา | สถานที่ (ไทย / อังกฤษ) | ชื่อจีน (ก๊อปปี้ลง Amap / Didi) | รถไฟฟ้า / การเดินทาง | เวลาเปิด-ปิด & โน้ตสำคัญ | หมุด Google Maps |
 | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| **1** | 09:00 – 09:45 | **เช็กเอาต์โรงแรมโซน Wangfujing** | `王府井` → `朝阳公园西三门` | **แนะนำ:** เรียก **Didi** พร้อมกระเป๋าเดินทางตรงไป **Chaoyang Park West Gate 3** (~20–25 นาที) • *หรือรถไฟฟ้า:* สาย 1 (`Wangfujing` → `Dawanglu`) ต่อสาย 14 ลง **Zaoying (枣营站) ทางออก D** เดิน 5 นาที | วันจันทร์พระราชวังต้องห้าม & ตัวหอฟ้าเทียนถานปิด แต่ **Pop Mart City Park & Sanlitun เปิดปกติ!** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Wangfujing%20Subway%20Station%20Beijing) |
+| **1** | 09:15 – 09:45 | **เช็กเอาต์ Qiuguo Courtyard Hotel (Dawanglu)** | `秋果庭院酒店(北京国贸大望路地铁站店)` | **โรงแรมอยู่ใกล้ Pop Mart มาก!** ขึ้น **สาย 14** จาก **Dawanglu (大望路)** ยิงตรงแค่ **3 สถานี** (`Jintailu` → `Chaoyang Park` → **Zaoying ทางออก D**) ~10 นาที • *หรือเรียก Didi พร้อมกระเป๋าตรงไปประตูตะวันตก 3 แค่ ~12–15 นาที (~5.5 กม.)* | ตื่นสายได้กว่าเดิมเยอะ! ออกเดินทางพร้อมกระเป๋าเพื่อไม่ต้องย้อนกลับโรงแรม • **Pop Mart & Sanlitun เปิดวันจันทร์ปกติ!** | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=No.%2016%20Xidawang%20Road%20Chaoyang%20Beijing) |
 | **2** | 10:00 – 11:45 | **Pop Mart City Park (Pop Land)** | `泡泡玛特城市乐园(朝阳公园西三门)` | เข้าทาง **ประตูตะวันตก 3 สวน Chaoyang Park** • **ฝากกระเป๋าใบใหญ่ที่ตู้ล็อกเกอร์บริการตนเองด้านขวาหน้าทางเข้าพาร์คได้เลย!** | เปิด **10:00 – 20:00** (เปิดวันจันทร์!) • บัตรเข้าชม ~**¥98–¥128** / รวมเครื่องเล่น ~**¥178–¥238** (จองล่วงหน้า Trip.com/Klook/WeChat) | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=POP%20LAND%20Chaoyang%20Park%20Beijing) |
 | **3** | 12:00 – 13:15 | **ติ่มซำ 100 ปี Tao Tao Ju (เถาเถาจวี)** | `陶陶居(三里屯太古里西区5层)` | รับกระเป๋าจากล็อกเกอร์ Pop Mart → เรียก **Didi 5–8 นาที** มาส่งหน้า **Taikoo Li West** แล้วขึ้น **ชั้น 5** | เปิดรอบเช้า-บ่าย **10:00 – 16:00** (ตามป้ายหน้าร้าน) • ห้ามพลาดก๋วยเตี๋ยวหลอดกุ้งทอดแดง & ขนมจีบกุ้ง • แวะซื้อ `Nintea Matcha` ซ้ำได้ในตึกเดียวกัน! | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Taikoo%20Li%20Sanlitun%20West%20Beijing) |
 | **4** | 13:20 – 14:15 | **สถานี Sanyuanqiao → Capital Airport Express** | `三元桥地铁站` → `首都国际机场T3` | **แบบรถไฟฟ้า (ไม่ติดรถติด):** จาก `Tuanjiehu` (สาย 10) นั่งขึ้นเหนือ **2 สถานี** ลง **Sanyuanqiao (三元桥)** ต่อ **Capital Airport Express (¥25, ~20–25 นาที)** • *หรือ Didi จาก Taikoo Li ยิงตรง PEK (~30–40 นาที)* | ระยะจากโซน Sanlitun/Sanyuanqiao ไปสนามบินใกล้และเป็นทางวันเวย์ ไม่ต้องวนย้อนเข้ากลางเมืองเลย! | [เปิดหมุด](https://www.google.com/maps/search/?api=1&query=Sanyuanqiao%20Station%20Beijing) |
@@ -139,15 +140,15 @@
 ## ส่วนที่ 2 : Map เส้นการเดินทางจากจุดแรกไปจุดสุดท้ายในแต่ละวัน
 
 ### แผนที่เส้นทาง Day 1 (เสาร์ 16 ม.ค. 2027)
-- **ลิงก์เส้นทางรวม Google Maps Day 1 (จุดแรก → จุดสุดท้าย):** [เปิดเส้นทาง Day 1 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Beijing+Capital+International+Airport+Terminal+3&destination=Taikoo+Li+Sanlitun+Beijing&waypoints=Wangfujing+Subway+Station+Beijing%7CUniversal+Studios+Beijing%7CChina+World+Mall+Beijing+Guomao&travelmode=transit)
+- **ลิงก์เส้นทางรวม Google Maps Day 1 (จุดแรก → จุดสุดท้าย):** [เปิดเส้นทาง Day 1 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Beijing+Capital+International+Airport+Terminal+3&destination=Taikoo+Li+Sanlitun+Beijing&waypoints=Dawanglu+Subway+Station+Beijing%7CUniversal+Studios+Beijing%7CChina+World+Mall+Beijing+Guomao&travelmode=transit)
 
 ![แผนที่เส้นทาง Day 1 ปักกิ่ง — PEK ถึง Sanlitun](./assets/maps/day1_route_map.png)
 
 ```mermaid
 flowchart LR
-    S1["1. สนามบิน PEK T3 (05:20)"] -->|"Airport Express ¥25 (06:22)"| S2["2. โรงแรม Wangfujing (ฝากกระเป๋า)"]
-    S2 -->|"สาย 1 ยิงตรง ~50 นาที"| S3["3. Universal Studios Beijing (10:00–18:00)"]
-    S3 -->|"สาย 1 ขากลับ ~40 นาที"| S4["4. China World Mall ชั้น 6 (วิว CBD ฟรี)"]
+    S1["1. สนามบิน PEK T3 (05:20)"] -->|"Airport Express > สาย 10 > สาย 1"| S2["2. Qiuguo Hotel Dawanglu (ฝากกระเป๋า)"]
+    S2 -->|"สาย 1 ยิงตรง ~40-45 นาที"| S3["3. Universal Studios Beijing (10:00–18:00)"]
+    S3 -->|"สาย 1 ขากลับ ~35 นาที"| S4["4. China World Mall ชั้น 6 (Guomao วิว CBD ฟรี)"]
     S4 -->|"สาย 10 เหนือ 2 สถานี"| S5["5. Sanlitun Taikoo Li (Fei Da Chu + Nintea)"]
     S5 -.->|"เดิน 5 นาที"| SA["Option A: Hu Teahouse 24 ชม."]
     S5 -.->|"สาย 10 เหนือ 5 สถานี / Didi"| SB["Option B: บาร์ InChimney"]
@@ -156,33 +157,34 @@ flowchart LR
 ---
 
 ### แผนที่เส้นทาง Day 2 (อาทิตย์ 17 ม.ค. 2027)
-- **ลิงก์เส้นทางรวม Google Maps Day 2 (จุดแรก → จุดสุดท้าย):** [เปิดเส้นทาง Day 2 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Temple+of+Heaven+East+Gate+Beijing&destination=Xidian+Memory+Creative+Town+Chaoyang+Beijing&waypoints=Xi+Xinglong+Street+Dongcheng+Beijing%7CQianmen+Street+Beijing%7CLi+Qun+Roast+Duck+Restaurant+Beijing%7CJingshan+Park+Beijing%7CShichahai+Beijing%7C49+Dongbuyaqiao+Hutong+Dongcheng+Beijing%7CBeijing+Department+Store+255+Wangfujing+Street+Beijing&travelmode=transit)
+- **ลิงก์เส้นทางรวม Google Maps Day 2 (จุดแรก → จุดสุดท้าย):** [เปิดเส้นทาง Day 2 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Dawanglu+Subway+Station+Beijing&destination=Xidian+Memory+Creative+Town+Chaoyang+Beijing&waypoints=Temple+of+Heaven+East+Gate+Beijing%7CXi+Xinglong+Street+Dongcheng+Beijing%7CQianmen+Street+Beijing%7CLi+Qun+Roast+Duck+Restaurant+Beijing%7CJingshan+Park+Beijing%7CShichahai+Beijing%7C49+Dongbuyaqiao+Hutong+Dongcheng+Beijing&travelmode=transit)
 
-![แผนที่เส้นทาง Day 2 ปักกิ่ง — หอฟ้าเทียนถาน ถึง Yan Wai Yan](./assets/maps/day2_route_map.png)
+![แผนที่เส้นทาง Day 2 ปักกิ่ง — Qiuguo Hotel ถึง Yan Wai Yan](./assets/maps/day2_route_map.png)
 
 ```mermaid
 flowchart LR
-    D1["1. หอฟ้าเทียนถาน (สาย 5)"] -->|"สาย 5→7 (2 สถานี)"| D2["2. Xi Xinglong St"]
+    D0["0. Qiuguo Hotel (08:00)"] -->|"สาย 14 > 7 > 5"| D1["1. หอฟ้าเทียนถาน (08:30)"]
+    D1 -->|"สาย 5→7 (2 สถานี)"| D2["2. Xi Xinglong St"]
     D2 -->|"เดิน ~10 นาที"| D3["3. Qianmen & Berry Beans"]
     D3 -->|"เดิน ~10 นาที"| D4["4. เป็ดปักกิ่ง Li Qun"]
     D4 -->|"สาย 8 (3 สถานี)"| D5["5. Jingshan Park"]
     D5 -->|"เดิน/Didi 5 นาที"| D6["6. Shichahai & Sugar Cafe"]
     D6 -->|"เดิน ~10 นาที"| D7["7. Voyage Coffee (ปิด 18:00)"]
     D7 -->|"สาย 8 ลงใต้ 3 สถานี"| D8["8. Bathhouse Cafe (Wangfujing B2)"]
-    D8 -->|"สาย 1 ตะวันออก 6 สถานี + Didi 5 นาที"| D9["9. โชว์วังหลวง Yan Wai Yan (18:30–20:30)"]
-    D9 -.->|"สาย 1 กลับเมือง"| DN["Option ค่ำ: ไฟกลางคืน Qianmen / Shichahai"]
+    D8 -->|"สาย 1 ออกตะวันออก + Didi 5 นาที"| D9["9. โชว์วังหลวง Yan Wai Yan (ใกล้โรงแรม 2 สถานี!)"]
+    D9 -.->|"สาย 1 กลับเมือง / Sanlitun"| DN["Option ค่ำ: ไฟกลางคืน Qianmen / Shichahai"]
 ```
 
 ---
 
 ### แผนที่เส้นทาง Day 3 (จันทร์ 18 ม.ค. 2027)
-- **ลิงก์เส้นทางรวม Google Maps Day 3 (จุดแรก → จุดสุดท้าย):** [เปิดเส้นทาง Day 3 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Wangfujing+Subway+Station+Beijing&destination=Beijing+Capital+International+Airport+Terminal+3&waypoints=POP+LAND+Chaoyang+Park+Beijing%7CTaikoo+Li+Sanlitun+West+Beijing%7CSanyuanqiao+Station+Beijing&travelmode=transit)
+- **ลิงก์เส้นทางรวม Google Maps Day 3 (จุดแรก → จุดสุดท้าย):** [เปิดเส้นทาง Day 3 บน Google Maps](https://www.google.com/maps/dir/?api=1&origin=Dawanglu+Subway+Station+Beijing&destination=Beijing+Capital+International+Airport+Terminal+3&waypoints=POP+LAND+Chaoyang+Park+Beijing%7CTaikoo+Li+Sanlitun+West+Beijing%7CSanyuanqiao+Station+Beijing&travelmode=transit)
 
-![แผนที่เส้นทาง Day 3 ปักกิ่ง — เช็กเอาต์ ถึง สนามบิน PEK](./assets/maps/day3_route_map.png)
+![แผนที่เส้นทาง Day 3 ปักกิ่ง — Qiuguo Hotel ถึง สนามบิน PEK](./assets/maps/day3_route_map.png)
 
 ```mermaid
 flowchart LR
-    M1["1. เช็กเอาต์ Wangfujing (09:00)"] -->|"Didi ~20 นาที / สาย 1→14"| M2["2. Pop Mart City Park (ฝากกระเป๋าหน้าทางเข้า)"]
+    M1["1. เช็กเอาต์ Qiuguo Hotel (09:15)"] -->|"สาย 14 ยิงตรง 3 สถานี / Didi ~12 นาที"| M2["2. Pop Mart City Park (ฝากกระเป๋าหน้าทางเข้า)"]
     M2 -->|"Didi ~5–8 นาที"| M3["3. ติ่มซำ Tao Tao Ju (Taikoo Li West 5F)"]
     M3 -->|"สาย 10 เหนือ 2 สถานี"| M4["4. Sanyuanqiao Airport Express (13:30)"]
     M4 -->|"Airport Express ¥25 (~20 นาที)"| M5["5. สนามบิน PEK T3 (TG615 17:05)"]
@@ -192,11 +194,16 @@ flowchart LR
 
 ## ส่วนที่ 3 : คู่มือเสริมและข้อมูลสำคัญอื่นๆ ตามเหมาะสม
 
-### 1. แนะนำจุดเลือกจองโรงแรม (2 คืน: 16–18 ม.ค. 2027)
-แนะนำเลือกโรงแรมที่เดินไม่เกิน **5–7 นาที** จากสถานีใดสถานีหนึ่งต่อไปนี้ครับ:
-- **อันดับ 1 — สถานี `Wangfujing (王府井站)` (สาย 1 & สาย 8) หรือ `Dongdan (东单站)` (สาย 1 & สาย 5):** ดีที่สุดสำหรับแพลนนี้! เพราะสาย 1 ยิงตรงทั้ง Universal Studios, Guomao (CBD), และ Yan Wai Yan (`Sihui East`), สาย 8 ยิงตรง Jingshan/Shichahai/Nanluoguxiang/Qianmen, และสาย 5 ยิงตรงหอฟ้าเทียนถาน + Beixinqiao (Airport Express)
-- **อันดับ 2 — สถานี `Qianmen (前门站)` (สาย 2 & สาย 8) หรือ `Zhushikou (珠市口站)` (สาย 7 & สาย 8):** เดินเที่ยวถนน Qianmen กลางคืนได้ทุกวัน + สาย 7 ยิงตรง Universal Studios Beijing ไม่ต้องเปลี่ยนสายเช่นกัน!
-- **อันดับ 3 — สถานี `Chongwenmen (崇文门站)` (สาย 2 & สาย 5):** เดินทางไปสนามบิน PEK ผ่าน Dongzhimen ง่ายมาก ใกล้หอฟ้าเทียนถานและถนนเฉียนเหมิน
+### 1. ข้อมูลโรงแรมที่จองแล้ว (2 คืน: 16–18 ม.ค. 2027)
+- **โรงแรม:** **Qiuguo Courtyard Hotel - Guomao Dawang Road Branch** (`秋果庭院酒店 · 北京国贸大望路地铁站店`)
+- **ที่อยู่สำหรับก๊อปปี้ลง Amap / Didi:** `北京市朝阳区西大望路下甸厂坡村16号广通惠河产业园103号` *(No. 103, Guangtong Huihe Industrial Park, No. 16 Changpo Village, Xidawang Road, Chaoyang District, Beijing 100022)*
+- **สถานีรถไฟฟ้าที่ใกล้ที่สุด:**
+  - **Dawanglu Station (`大望路站`) — สาย 1 & สาย 14:** เดินราว 5–8 นาที (~800–900 ม.) ตามถนน Xidawang Road (ทางออก **Exit E** มีลิฟต์ หรือฝั่งใต้ของถนน Jianguo Road คือ **Exit B/C**)
+  - **Jiulongshan Station (`九龙山站`) — สาย 7 & สาย 14:** อยู่ทางใต้ถัดไป 1 สถานี (ใช้สาย 7 วิ่งตรงไปโซนเทียนถาน/Qianmen ได้สะดวกมาก)
+- **จุดเด่นของทำเลนี้กับแพลนของคุณ:**
+  - **Day 1:** สาย 1 ยิงตรง Universal Studios ~40–45 นาที (ใกล้กว่า Wangfujing 15 นาที!), ขากลับผ่าน China World Mall (`Guomao`) แค่ 1 สถานี และนั่ง Didi จาก Sanlitun กลับโรงแรมแค่ ~10–15 นาที
+  - **Day 2:** จบโชว์วังหลวง `Yan Wai Yan` (`Sihui East`) แล้วอยู่ห่างโรงแรม **แค่ 2 สถานีสาย 1 (~6 นาที)** แวะเก็บของได้ทันที
+  - **Day 3:** โรงแรมอยู่บน **สาย 14** ตรงขึ้นเหนือ **แค่ 3 สถานีถึง Pop Mart City Park (`Zaoying`)** (~10 นาที) ตื่นสายได้กว่าเดิมและวิ่งวันเวย์ไปสนามบิน PEK ไม่ย้อนเลย!
 
 ---
 
@@ -210,9 +217,9 @@ flowchart LR
 ---
 
 ### 3. แผนจัดการกระเป๋าเดินทาง (05:20 AM วันแรก & วันกลับ 18 ม.ค.)
-- **เช้าวันเสาร์ 16 ม.ค. (ลงเครื่อง 05:20):** รถไฟ Capital Airport Express จาก Terminal 3 ขบวนแรกออก **06:22 น.** (ซึ่งพอดีกับเวลาผ่าน ตม. + รับกระเป๋า) นำกระเป๋าไปฝากฟรีที่โรงแรมโซน Wangfujing ก่อนนั่งสาย 1 ตัวปลิวไป Universal Studios (หมายเหตุ: ถ้าผ่าน ตม. เร็วกว่า 06:00 และไม่อยากรอรถไฟ สามารถเรียก Didi / แท็กซี่สนามบินเข้าโรงแรมได้เลย ~45–60 นาที)
+- **เช้าวันเสาร์ 16 ม.ค. (ลงเครื่อง 05:20):** รถไฟ Capital Airport Express จาก Terminal 3 ขบวนแรกออก **06:22 น.** (ลง `Sanyuanqiao` → สาย 10 `Guomao` → สาย 1 ลง `Dawanglu` แล้วเดินหรือเรียกรถ ~3–5 นาที) นำกระเป๋าไปฝากฟรีที่ **Qiuguo Courtyard Hotel** ก่อนขึ้นสาย 1 ตัวปลิวไป Universal Studios (หมายเหตุ: ถ้าผ่าน ตม. เร็วกว่า 06:00 หรือมีกระเป๋าใหญ่หลายใบ เรียก **Didi จาก PEK T3 ยิงตรงหน้าโรงแรม** ใช้เวลาราว 35–45 นาที จะสบายกว่ามากครับ!)
 - **เช้าวันจันทร์ 18 ม.ค. (วันเวย์ไปสนามบิน PEK):**
-  1. เช็กเอาต์แล้วนำกระเป๋าไป **Pop Mart City Park (Chaoyang Park West Gate 3)** → ฝากไว้ที่ **ตู้ล็อกเกอร์บริการตนเองด้านขวาของประตูทางเข้า** (มีตู้ขนาดใหญ่สำหรับกระเป๋าเดินทาง)
+  1. เช็กเอาต์ 09:15 น. นั่ง **สาย 14 จาก Dawanglu แค่ 3 สถานีถึง `Zaoying` (ทางออก D)** หรือเรียก **Didi 12–15 นาที** นำกระเป๋าไป **Pop Mart City Park (Chaoyang Park West Gate 3)** → ฝากไว้ที่ **ตู้ล็อกเกอร์บริการตนเองด้านขวาของประตูทางเข้า** (มีตู้ขนาดใหญ่สำหรับกระเป๋าเดินทาง)
   2. เที่ยงรับกระเป๋านั่ง Didi 5–8 นาทีไปกินติ่มซำ **Tao Tao Ju ชั้น 5 Taikoo Li West** (สามารถเข็นวางข้างโต๊ะในร้าน หรือถ้าอยากเดินช้อป Sanlitun ตัวปลิว ให้เสิร์ช **`行李寄存`** ใน Alipay/WeChat Mini-Program เช่น `途简单` จะมีจุดรับฝากแถว Taikoo Li / Tuanjiehu ค่าฝาก ~¥10–¥20/ใบ)
   3. 13:20 น. นั่งรถไฟฟ้า 2 สถานีไปขึ้น **Airport Express ที่ Sanyuanqiao** (¥25) หรือเรียก Didi ตรงจากหน้า Taikoo Li ไป PEK Terminal 3 (~30–40 นาที) ถึง ~14:15 น. สบายๆ!
 
